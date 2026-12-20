@@ -654,7 +654,7 @@ function myCalendar(){
 }
 const cls=e=>e.kind!='work'?'k-'+e.kind:e.key=='sat'?'k-sat':e.key=='sun'?'k-sun':e.key=='daily'?'k-daily':MINE.shifts[e.key].sheet=='Stats'?'k-stat':'k-hol';
 function dayDetail(e){
-  let h='<div class="mydet" id="mydet"><div class="mydh"><b>'+fmtL(e.t)+'</b><span>'+(e.dw==4&&e.cyc==2?'<b class="payd">Payday</b> \u00b7 ':'')+(e.hol?esc(e.hol)+' · ':'')+(e.w>=0?'Week '+e.wk+' · ':'')+'Days-off week '+e.cyc+'</span></div>';
+  let h='<div class="mydet" id="mydet"><div class="mydh"><b>'+fmtL(e.t)+'</b><span>'+(e.dw==4&&e.cyc==1?'<b class="payd">Payday</b> \u00b7 ':'')+(e.hol?esc(e.hol)+' · ':'')+(e.w>=0?'Week '+e.wk+' · ':'')+'Days-off week '+e.cyc+'</span></div>';
   if(e.kind=='work'){const x=MINE.shifts[e.key];h+=cardHTML(x,{hasPay:x.hasPay,hasDay:false,hasOpen:false},false,0,1,{mine:true,label:x.label})}
   else h+='<p class="myoff '+cls(e)+'">'+esc(e.note)+'</p>';
   return h+'</div>';
@@ -686,7 +686,7 @@ function renderMine(){
       const W=C.slice(i,i+7);if(!W.some(e=>mon(e)==m))continue;
       const f=W[0],l=W[W.length-1],tag=f.w<0?'':f.hol||(W.some(e=>e.kind=='vac')?'Vacation':'');
       h+='<div class="mywk"><div class="mywl"><b>'+(f.w>=0?'Week '+f.wk:esc(f.hol||''))+'</b> '+MONS[new Date(f.t).getUTCMonth()]+' '+new Date(f.t).getUTCDate()+'\u2013'+(new Date(l.t).getUTCMonth()!=new Date(f.t).getUTCMonth()?MONS[new Date(l.t).getUTCMonth()]+' ':'')+new Date(l.t).getUTCDate()+'<i>Days-off week '+f.cyc+'</i>'+(tag?'<em>'+esc(tag)+'</em>':'')+'</div><div class="mygrid">'
-        +W.map(e=>mon(e)!=m?'<span class="myc blank" aria-hidden="true"></span>':'<button type="button" class="myc '+cls(e)+(e.date==mySel?' sel':'')+(e.date==today?' today':'')+(e.dw==4&&e.cyc==2?' pay':'')+'" data-day="'+e.date+'" aria-pressed="'+(e.date==mySel)+'" aria-label="'+fmtL(e.t)+': '+esc(e.kind=='work'?S[e.key].label+' shift '+S[e.key].s:e.note)+'"><span class="n">'+new Date(e.t).getUTCDate()+'</span><span class="v">'+(e.kind=='work'?esc(S[e.key].s):e.kind=='vac'?'Vac':e.kind=='hday'?'Stat':'Off')+'</span></button>').join('')+'</div>';
+        +W.map(e=>mon(e)!=m?'<span class="myc blank" aria-hidden="true"></span>':'<button type="button" class="myc '+cls(e)+(e.date==mySel?' sel':'')+(e.date==today?' today':'')+(e.dw==4&&e.cyc==1?' pay':'')+'" data-day="'+e.date+'" aria-pressed="'+(e.date==mySel)+'" aria-label="'+fmtL(e.t)+': '+esc(e.kind=='work'?S[e.key].label+' shift '+S[e.key].s:e.note)+'"><span class="n">'+new Date(e.t).getUTCDate()+'</span><span class="v">'+(e.kind=='work'?esc(S[e.key].s):e.kind=='vac'?'Vac':e.kind=='hday'?'Stat':'Off')+'</span></button>').join('')+'</div>';
       const sel=W.find(e=>e.date==mySel&&mon(e)==m);if(sel)h+=dayDetail(sel);
       h+='</div>';
     }
