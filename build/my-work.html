@@ -698,6 +698,7 @@ function renderMine(){
   if(myTab=='runs')h=runsHTML(S,C,today);
   if(myTab=='shifts')h='<h2 class="h2">Booked work</h2><div class="mytoolbar"><div class="mytbinfo"><span class="mytbc">Off Week 1: <strong>'+MINE.daysOff['1'].map(d=>d+' 1').join(', ')+'</strong></span><span class="mytbc">Off Week 2: <strong>'+MINE.daysOff['2'].map(d=>d+' 2').join(', ')+'</strong></span>'+MINE.vacationWeeks.map(w=>{const a=ud(MINE.anchor)+(w-1)*7*DMS,z=a+6*DMS,A=new Date(a),Z=new Date(z);return '<span class="mytbc vac">Vacation: <strong>Week '+w+' ('+MONS[A.getUTCMonth()]+' '+A.getUTCDate()+'\u2013'+(Z.getUTCMonth()!=A.getUTCMonth()?MONS[Z.getUTCMonth()]+' ':'')+Z.getUTCDate()+')</strong></span>'}).join('')+'</div><button type="button" class="myall" id="myall" aria-pressed="false">Expand all</button></div><div class="list">'+Object.entries(S).map(([key,x])=>'<details class="mygrp"><summary class="mywhen">'+esc(x.when)+'<span class="mychev" aria-hidden="true"></span></summary>'+cardHTML(x,{hasPay:x.hasPay,hasDay:false,hasOpen:false},false,0,1,{mine:true,label:x.label,pad:PADDLE[key]?key:''})+'</details>').join('')+'</div>';
   $('view').innerHTML=h;
+  if(myTab=='pad')syncPaddle(true);
   fitOne();
   $('mytabs').innerHTML=[['sum','Summary','<path d="M4 19V9M10 19V5M16 19v-7M21 19H3"/>'],['pad','Shift Paddle','<rect x="5" y="4" width="14" height="17" rx="2.5"/><path d="M9 4V3h6v1M8.5 9.5h7M8.5 13h7M8.5 16.5h4"/>'],['cal','Calendar','<rect x="4" y="5" width="16" height="15" rx="2.5"/><path d="M4 10h16M8.5 3v4M15.5 3v4"/>'],['shifts','Booked Work','<rect x="3.5" y="7" width="17" height="12.5" rx="2.5"/><path d="M8.5 7V5.5A1.5 1.5 0 0110 4h4a1.5 1.5 0 011.5 1.5V7M3.5 12.5h17"/>'],['all','All Paddles','<rect x="7" y="3.5" width="13" height="15" rx="2"/><path d="M4 7v12.5A1.5 1.5 0 005.5 21H15M10.5 8h6M10.5 11.5h6M10.5 15h3.5"/>'],['runs','Runs','<circle cx="6" cy="6" r="2.2"/><circle cx="18" cy="18" r="2.2"/><path d="M8.2 6H15a3 3 0 010 6H9a3 3 0 000 6h6.8"/>']].map(t=>'<button type="button" data-tab="'+t[0]+'"'+(myTab==t[0]?' aria-current="page"':'')+'><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">'+t[2]+'</svg>'+t[1]+'</button>').join('');
 }
@@ -705,14 +706,32 @@ let myTab='sum';
 $('mytabs').addEventListener('click',e=>{const b=e.target.closest('[data-tab]');if(!b||b.dataset.tab==myTab)return;myTab=b.dataset.tab;lsSet('my-work-tab',myTab);renderMine();window.scrollTo(0,0)});
 const WX={};
 function wxFor(d,today){const w=WX[d];if(w)return esc(w);const days=Math.round((Date.parse(d)-Date.parse(today))/864e5);if(days>14){const f=new Date(Date.parse(d)-14*864e5);return 'Ottawa forecast from '+MONS[f.getUTCMonth()]+' '+f.getUTCDate()}return 'Ottawa forecast not loaded'}
-let padKey=null;
+let padKey=null,pdDate='';
 const tmin=t=>{const [a,b]=t.split(':');return +a*60+ +b},dur=m=>(m>=60?Math.floor(m/60)+'h '+String(m%60).padStart(2,'0'):m+' min');
+function syncPaddle(init){
+  if(myTab!='pad'||!pdDate)return;
+  const ds=[...document.querySelectorAll('#view .pdtrip details[data-st]')];
+  if(!ds.length)return;
+  const n=new Date(),today=iso(Date.UTC(n.getFullYear(),n.getMonth(),n.getDate()));
+  const now=today<pdDate?-1:(today>pdDate?1440:0)+n.getHours()*60+n.getMinutes();
+  let cur=-1,next=-1;
+  ds.forEach((d,i)=>{const st=+d.dataset.st,en=+d.dataset.en;if(now>=st&&now<en)cur=i;else if(next<0&&st>now)next=i});
+  ds.forEach((d,i)=>{
+    const en=+d.dataset.en,st=now>=en?'done':i==cur?'cur':i==next?'next':'later';
+    if(init){d.open=(st=='cur'||st=='next')}
+    else if(d.dataset.pdst!=st){if(st=='done')d.open=false;else if(st=='cur'||st=='next')d.open=true}
+    d.dataset.pdst=st;
+  });
+}
+setInterval(()=>syncPaddle(false),15000);
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)syncPaddle(false)});
 function paddleHTML(S,C,today,mode){
   let h,key;
   if(mode=='cur'){
     h='<h2 class="h2">Shift Paddle</h2>';
     const nx=C.find(e=>e.kind=='work'&&e.date>=today);
-    if(!nx)return h+'<div class="panel pdempty">No more booked shifts this season.</div>';
+    if(!nx){pdDate='';return h+'<div class="panel pdempty">No more booked shifts this season.</div>';}
+    pdDate=nx.date;
     const x0=S[nx.key];
     h+='<div class="pdwhen"><b>'+fmtD(nx.t)+', '+new Date(nx.t).getUTCFullYear()+'</b><span>Run'+([...new Set(x0.runs.map(p=>p[0]))].length>1?'s':'')+' <b>'+[...new Set(x0.runs.map(p=>p[0]))].map(esc).join(' + ')+'</b></span></div>';
     if(!PADDLE[nx.key])return h+'<div class="panel pdempty">No Paddle information available<button type="button" class="pdv" data-padgo="">All Paddles ›</button></div>';
@@ -730,6 +749,7 @@ function paddleHTML(S,C,today,mode){
     +'<div class="pdmeta"><div><dt>Sign on</dt><dd>'+pcs[0][3]+'</dd></div><div><dt>Sign off</dt><dd>'+pcs[pcs.length-1][4]+'</dd></div><div><dt>Plat</dt><dd>'+esc(x.tot)+'</dd></div>'+(x.pay?'<div><dt>Pay</dt><dd>'+esc(x.pay)+'</dd></div>':'')+'</div>'
     +'<div class="pdroutes">'+routes.map(n=>'<span>'+esc(n)+'</span>').join('')+'</div></section>';
   const near=(list,t)=>list.reduce((b,c)=>b==null||Math.abs(c.d)<Math.abs(b.d)?c:b,null);
+  let prevSt=-1;
   pcs.forEach((pc,pi)=>{
     const r=RUNS[pc[0]];if(!r)return;
     const its=r.items,lastIx=its.length-1;
@@ -761,7 +781,12 @@ function paddleHTML(S,C,today,mode){
       if(it.k=='trip'){
         const s0=it.stops[0],s1=it.stops[it.stops.length-1];
         if(last&&!it.cont){const g=tmin(s0[0])-tmin(last);if(g>0)h+='<li class="pdgap">'+dur(g)+' before trip</li>'}
-        h+='<li class="pdtrip'+(it.cont?' cont':'')+'"><details open><summary><span class="pdno">'+(it.no||'')+'</span><span class="pdrt">'+esc(it.route)+'</span><span class="pdto">'+esc(it.to)+'<small>'+(it.cont?'continues · ':'')+s0[0]+' – '+s1[0]+'<em class="pdrun-t">'+dur((tmin(s1[0])-tmin(s0[0])+1440)%1440)+'</em></small></span><i class="mychev" aria-hidden="true"></i></summary><ul>'
+        let st=tmin(s0[0]),en=tmin(s1[0]);
+        if(prevSt>=0&&st<prevSt-720)st+=1440;
+        while(en<st)en+=1440;
+        prevSt=st;
+        const da=mode=='cur'?' data-st="'+st+'" data-en="'+en+'"':' open';
+        h+='<li class="pdtrip'+(it.cont?' cont':'')+'"><details'+da+'><summary><span class="pdno">'+(it.no||'')+'</span><span class="pdrt">'+esc(it.route)+'</span><span class="pdto">'+esc(it.to)+'<small>'+(it.cont?'continues · ':'')+s0[0]+' – '+s1[0]+'<em class="pdrun-t">'+dur((tmin(s1[0])-tmin(s0[0])+1440)%1440)+'</em></small></span><i class="mychev" aria-hidden="true"></i></summary><ul>'
           +(it.notes||[]).map(n=>'<li class="pdtn">'+esc(n)+'</li>').join('')+it.stops.map((st,k)=>'<li'+(k==0||k==it.stops.length-1?' class="end"':'')+'><time>'+st[0]+'</time><span>'+esc(st[1])+'</span></li>').join('')+'</ul></details></li>';
         last=s1[0];continue}
       if(it.k=='text')h+='<li class="pdnote">'+esc(it.t)+'</li>';
