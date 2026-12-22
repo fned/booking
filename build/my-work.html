@@ -734,7 +734,7 @@ function paddleHTML(S,C,today,mode){
     pdDate=nx.date;
     const x0=S[nx.key];
     h+='<div class="pdwhen"><b>'+fmtD(nx.t)+', '+new Date(nx.t).getUTCFullYear()+'</b><span>Run'+([...new Set(x0.runs.map(p=>p[0]))].length>1?'s':'')+' <b>'+[...new Set(x0.runs.map(p=>p[0]))].map(esc).join(' + ')+'</b></span></div>';
-    if(!PADDLE[nx.key])return h+'<div class="panel pdempty">No Paddle information available<button type="button" class="pdv" data-padgo="">All Paddles ›</button></div>';
+    if(!PADDLE[nx.key]){pdDate='';return h+'<div class="panel pdempty">No Paddle information available<button type="button" class="pdv" data-padgo="">All Paddles ›</button></div>';}
     key=nx.key;
   }else{
     const ord=['daily','sat','sun','xmas','ny','mb','dec28','easter'];
