@@ -662,10 +662,11 @@ function dayDetail(e){
 function renderMine(){
   if(typeof MINE=='undefined'||!MINE){$('view').innerHTML='<div class="empty"><b>No booked work saved</b>Send your booked shifts to add them here.</div>';return}
   const C=myCalendar(),n=new Date(),today=iso(Date.UTC(n.getFullYear(),n.getMonth(),n.getDate()));
-  const work=C.filter(e=>e.kind=='work'),next=C.find(e=>e.date>=today&&e.kind=='work');
+  const work=C.filter(e=>e.kind=='work'),S=MINE.shifts,next=nextShift(C,S,n);
+  curShiftDate=next?next.date:'';
   if(mySel===null||(mySel&&!C.some(e=>e.date==mySel)))mySel=(C.find(e=>e.date==today)||next||C[0]).date;
   const plat=work.reduce((a,e)=>a+tm(MINE.shifts[e.key].tot),0);
-  const cnt=k=>C.filter(e=>e.kind==k).length,S=MINE.shifts;
+  const cnt=k=>C.filter(e=>e.kind==k).length;
   const nv=C.find(e=>e.kind=='vac'&&e.date>=today),dv=nv?Math.round((Date.parse(nv.date)-Date.parse(today))/864e5):-1;
   const vacIn=!nv?'<span class="myvin done">Taken</span>':dv==0?'<span class="myvin">On vacation now</span>':'<span class="myvin">in <b>'+dv+'</b> day'+(dv==1?'':'s')+'</span>';
   let h='<h2 class="h2">My booked work</h2><section class="panel mysum"><div class="mytot"><div><b>'+work.length+'<small>/'+C.length+'</small></b>work days</div><div><b>'+(cnt('off')+cnt('hday'))+'</b>days off</div><div><b>'+cnt('vac')+'</b>vacation days</div></div>'
@@ -706,8 +707,18 @@ let myTab='sum';
 $('mytabs').addEventListener('click',e=>{const b=e.target.closest('[data-tab]');if(!b||b.dataset.tab==myTab)return;myTab=b.dataset.tab;lsSet('my-work-tab',myTab);renderMine();window.scrollTo(0,0)});
 const WX={};
 function wxFor(d,today){const w=WX[d];if(w)return esc(w);const days=Math.round((Date.parse(d)-Date.parse(today))/864e5);if(days>14){const f=new Date(Date.parse(d)-14*864e5);return 'Ottawa forecast from '+MONS[f.getUTCMonth()]+' '+f.getUTCDate()}return 'Ottawa forecast not loaded'}
-let padKey=null,pdDate='';
+let padKey=null,pdDate='',curShiftDate='';
 const tmin=t=>{const [a,b]=t.split(':');return +a*60+ +b},dur=m=>(m>=60?Math.floor(m/60)+'h '+String(m%60).padStart(2,'0'):m+' min');
+function shiftEndMin(x){const pcs=x.runs,s=tmin(pcs[0][3]);let e=tmin(pcs[pcs.length-1][4]);if(e<s)e+=1440;return e}
+function nextShift(C,S,n){const today=iso(Date.UTC(n.getFullYear(),n.getMonth(),n.getDate())),now=n.getHours()*60+n.getMinutes();return C.find(e=>e.kind=='work'&&(e.date>today||(e.date==today&&now<shiftEndMin(S[e.key]))))}
+function tickLive(){
+  if(myTab!='pad'&&myTab!='sum')return;
+  if(typeof MINE!='undefined'&&MINE){
+    const nx=nextShift(myCalendar(),MINE.shifts,new Date());
+    if((nx?nx.date:'')!=curShiftDate){renderMine();return}
+  }
+  if(myTab=='pad')syncPaddle(false);
+}
 function syncPaddle(init){
   if(myTab!='pad'||!pdDate)return;
   const ds=[...document.querySelectorAll('#view .pdtrip details[data-st]')];
@@ -723,13 +734,13 @@ function syncPaddle(init){
     d.dataset.pdst=st;
   });
 }
-setInterval(()=>syncPaddle(false),15000);
-document.addEventListener('visibilitychange',()=>{if(!document.hidden)syncPaddle(false)});
+setInterval(tickLive,15000);
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)tickLive()});
 function paddleHTML(S,C,today,mode){
   let h,key;
   if(mode=='cur'){
     h='<h2 class="h2">Shift Paddle</h2>';
-    const nx=C.find(e=>e.kind=='work'&&e.date>=today);
+    const nx=nextShift(C,S,new Date());
     if(!nx){pdDate='';return h+'<div class="panel pdempty">No more booked shifts this season.</div>';}
     pdDate=nx.date;
     const x0=S[nx.key];
