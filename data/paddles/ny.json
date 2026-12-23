@@ -1,0 +1,1061 @@
+[
+  {
+    "id": "024004",
+    "run": "24-04",
+    "day": "Reduced Week",
+    "effective": "December 21, 2026",
+    "type": "",
+    "routes": [
+      "17",
+      "24",
+      "35",
+      "56"
+    ],
+    "items": [
+      {
+        "k": "note",
+        "t": "Conduct Post Trip Checks at the End of Each Trip and at the End of the Line"
+      },
+      {
+        "k": "stop",
+        "time": "06:04",
+        "at": "Industrial Garage",
+        "tag": "Sign-on"
+      },
+      {
+        "k": "stop",
+        "time": "06:14",
+        "at": "Industrial Garage"
+      },
+      {
+        "k": "dir",
+        "t": "(L) INDUSTRIAL, INNES, (L) BLAIR , (L) MONTREAL RD, (R) WANAKI, CONTINUE WANAKI TO SCHEDULE."
+      },
+      {
+        "k": "trip",
+        "route": "17",
+        "to": "Parliament Station",
+        "no": 1,
+        "stops": [
+          [
+            "06:30",
+            "Wanaki/Mikinak"
+          ],
+          [
+            "06:37",
+            "Brittany"
+          ],
+          [
+            "06:40",
+            "Montreal/St.L"
+          ],
+          [
+            "06:50",
+            "Rideau / Charlotte"
+          ],
+          [
+            "06:57",
+            "Rideau C. W A"
+          ],
+          [
+            "07:00",
+            "Parliament Station B"
+          ]
+        ],
+        "notes": [
+          "NOTE: Lay-up before trip in the bay on Wanaki northbound, just south of Mikinak."
+        ]
+      },
+      {
+        "k": "trip",
+        "route": "35",
+        "to": "Blair Station",
+        "no": 2,
+        "stops": [
+          [
+            "07:32",
+            "Sweet Valley / Tenth Line"
+          ],
+          [
+            "07:36",
+            "Harvest Valley / Lakeridge"
+          ],
+          [
+            "07:49",
+            "Charlemagne / Bottriel"
+          ],
+          [
+            "07:54",
+            "Tenth Line/Charlemagne"
+          ],
+          [
+            "08:02",
+            "Place d'Orleans Station E"
+          ],
+          [
+            "08:04",
+            "Orleans Park & Ride F"
+          ],
+          [
+            "08:07",
+            "Jeanne D'Arc / Hwy 174 2A"
+          ],
+          [
+            "08:17",
+            "Blair Station C"
+          ]
+        ],
+        "notes": [
+          "NOTE: No layup on Sweetvalley."
+        ]
+      },
+      {
+        "k": "dir",
+        "t": "CONTINUE ROADWAY, (R) ROADWAY TO BLAIR, (R) BLAIR, (L) RAMP HIGHWAY 174 EAST, EXIT MONTREAL RD,(L) MONTREAL TO SCHDULE."
+      },
+      {
+        "k": "trip",
+        "route": "24",
+        "to": "St Laurent Station",
+        "no": 3,
+        "stops": [
+          [
+            "08:31",
+            "Montreal/Hwy"
+          ],
+          [
+            "08:33",
+            "Shefford/Loyola"
+          ],
+          [
+            "08:43",
+            "Ogilvie/Lassiter"
+          ],
+          [
+            "08:50",
+            "Gloucster HS"
+          ],
+          [
+            "08:55",
+            "Blair Station A"
+          ]
+        ],
+        "notes": [
+          "NOTE:Please adhere to posted speed limit of 50 km/h on Ogilvie between Montreal and Quincy."
+        ]
+      },
+      {
+        "k": "relief",
+        "time": "08:55",
+        "at": "Blair Station A"
+      },
+      {
+        "k": "trip",
+        "route": "24",
+        "to": "St Laurent Station",
+        "no": 3,
+        "stops": [
+          [
+            "09:05",
+            "St Laurent Station C"
+          ]
+        ],
+        "cont": true
+      },
+      {
+        "k": "trip",
+        "route": "24",
+        "to": "Chapel Hill / P & R",
+        "no": 4,
+        "stops": [
+          [
+            "09:23",
+            "St Laurent Station A"
+          ],
+          [
+            "09:35",
+            "Blair Station B"
+          ],
+          [
+            "09:47",
+            "Ogilvie/Mtrl"
+          ],
+          [
+            "09:57",
+            "Montreal/Hwy"
+          ],
+          [
+            "10:05",
+            "Bearbrook / Westpark"
+          ],
+          [
+            "10:12",
+            "Innes / Eastpark"
+          ],
+          [
+            "10:32",
+            "Chapel Hill / P & R A"
+          ]
+        ],
+        "notes": [
+          "NOTE:Please adhere to posted speed limit of 50 km/h on Ogilvie between Montreal and Quincy."
+        ]
+      },
+      {
+        "k": "trip",
+        "route": "24",
+        "to": "St Laurent Station",
+        "no": 5,
+        "stops": [
+          [
+            "10:39",
+            "Chapel Hill / P & R A"
+          ],
+          [
+            "10:55",
+            "Innes / Eastpark"
+          ],
+          [
+            "11:00",
+            "Bearbrook / Westpark"
+          ],
+          [
+            "11:06",
+            "Shefford/Loyola"
+          ],
+          [
+            "11:16",
+            "Ogilvie/Lassiter"
+          ],
+          [
+            "11:23",
+            "Gloucster HS"
+          ],
+          [
+            "11:33",
+            "Blair Station A"
+          ],
+          [
+            "11:44",
+            "St Laurent Station C"
+          ]
+        ],
+        "notes": [
+          "NOTE:Please adhere to posted speed limit of 50 km/h on Ogilvie between Montreal and Quincy."
+        ]
+      },
+      {
+        "k": "trip",
+        "route": "24",
+        "to": "Chapel Hill / P & R",
+        "no": 6,
+        "stops": [
+          [
+            "11:53",
+            "St Laurent Station A"
+          ],
+          [
+            "12:05",
+            "Blair Station B"
+          ]
+        ],
+        "notes": [
+          "NOTE:Please adhere to posted speed limit of 50 km/h on Ogilvie between Montreal and Quincy."
+        ]
+      },
+      {
+        "k": "relief",
+        "time": "12:05",
+        "at": "Blair Station B"
+      },
+      {
+        "k": "trip",
+        "route": "24",
+        "to": "Chapel Hill / P & R",
+        "no": 6,
+        "stops": [
+          [
+            "12:17",
+            "Ogilvie/Mtrl"
+          ],
+          [
+            "12:27",
+            "Montreal/Hwy"
+          ],
+          [
+            "12:34",
+            "Bearbrook / Westpark"
+          ],
+          [
+            "12:41",
+            "Innes / Eastpark"
+          ],
+          [
+            "12:59",
+            "Chapel Hill / P & R A"
+          ]
+        ],
+        "cont": true
+      },
+      {
+        "k": "trip",
+        "route": "24",
+        "to": "St Laurent Station",
+        "no": 7,
+        "stops": [
+          [
+            "13:07",
+            "Chapel Hill / P & R A"
+          ],
+          [
+            "13:23",
+            "Innes / Eastpark"
+          ],
+          [
+            "13:28",
+            "Bearbrook / Westpark"
+          ],
+          [
+            "13:34",
+            "Shefford/Loyola"
+          ],
+          [
+            "13:44",
+            "Ogilvie/Lassiter"
+          ],
+          [
+            "13:51",
+            "Gloucster HS"
+          ],
+          [
+            "14:01",
+            "Blair Station A"
+          ],
+          [
+            "14:12",
+            "St Laurent Station C"
+          ]
+        ],
+        "notes": [
+          "NOTE:Please adhere to posted speed limit of 50 km/h on Ogilvie between Montreal and Quincy."
+        ]
+      },
+      {
+        "k": "dir",
+        "t": "CONTINUE ROADWAY TO LOWER LEVEL, (L) RAMP TO ST. LAURENT, (L) ST. LAURENT, (L) INNES, BLACKBURN BYPASS, (R) NAVAN RD, (L) BRIAN COBURN (L) INTO CHAPEL HILL PARK AND RIDE."
+      },
+      {
+        "k": "trip",
+        "route": "24",
+        "to": "St Laurent Station",
+        "no": 8,
+        "stops": [
+          [
+            "14:37",
+            "Chapel Hill / P & R A"
+          ],
+          [
+            "14:49",
+            "Innes / Eastpark"
+          ],
+          [
+            "14:53",
+            "Bearbrook / Westpark"
+          ],
+          [
+            "15:00",
+            "Shefford/Loyola"
+          ],
+          [
+            "15:10",
+            "Ogilvie/Lassiter"
+          ],
+          [
+            "15:17",
+            "Gloucster HS"
+          ],
+          [
+            "15:26",
+            "Blair Station A"
+          ]
+        ],
+        "notes": [
+          "NOTE:Please adhere to posted speed limit of 50 km/h on Ogilvie between Montreal and Quincy."
+        ]
+      },
+      {
+        "k": "relief",
+        "time": "15:26",
+        "at": "Blair Station A"
+      },
+      {
+        "k": "trip",
+        "route": "24",
+        "to": "St Laurent Station",
+        "no": 8,
+        "stops": [
+          [
+            "15:36",
+            "St Laurent Station C"
+          ]
+        ],
+        "cont": true
+      },
+      {
+        "k": "dir",
+        "t": "CONTINUE ROADWAY TO LOWER LEVEL, (L) RAMP TO ST LAURENT, (L) ST LAURENT, (R) TREMBLAY, (R) VANIER PKWY, (R) RAMP TO QUEENSWAY WEST, EXIT PARKDALE, (R) PARKDALE, (L) SCOTT, (R) TUNNEYS STATION."
+      },
+      {
+        "k": "trip",
+        "route": "56",
+        "to": "Union",
+        "no": 9,
+        "stops": [
+          [
+            "16:10",
+            "Tunney's Station E"
+          ],
+          [
+            "16:24",
+            "Parkdale / Carling"
+          ],
+          [
+            "16:30",
+            "Preston / Carling"
+          ],
+          [
+            "16:42",
+            "Isabella / Metcalfe"
+          ],
+          [
+            "16:51",
+            "Lees Station B"
+          ],
+          [
+            "17:19",
+            "Union"
+          ]
+        ]
+      },
+      {
+        "k": "trip",
+        "route": "56",
+        "to": "Tunney's Station",
+        "no": 10,
+        "stops": [
+          [
+            "17:31",
+            "Union"
+          ],
+          [
+            "17:45",
+            "Lees Station A"
+          ],
+          [
+            "18:04",
+            "Preston / Carling A"
+          ],
+          [
+            "18:08",
+            "Inglewood at Hospital"
+          ],
+          [
+            "18:26",
+            "Tunney's Station E"
+          ]
+        ]
+      },
+      {
+        "k": "trip",
+        "route": "56",
+        "to": "Union",
+        "no": 11,
+        "stops": [
+          [
+            "18:30",
+            "Tunney's Station E"
+          ],
+          [
+            "18:39",
+            "Parkdale / Carling"
+          ],
+          [
+            "18:44",
+            "Preston / Carling"
+          ],
+          [
+            "18:53",
+            "Isabella / Metcalfe"
+          ],
+          [
+            "19:00",
+            "Lees Station B"
+          ],
+          [
+            "19:20",
+            "Union"
+          ]
+        ]
+      },
+      {
+        "k": "note",
+        "t": "Conduct Post Trip Checks at the End of Each Trip and at the End of the Line"
+      },
+      {
+        "k": "dir",
+        "t": "GO AROUND THE TRAFFIC CIRCLE TO HEAD SOUTH ON KING EDWARD, (L) ST.PATRICK, (R) VANIER PKWY, CONTINUE TO RAMP FOR QUEENSWAY EAST, EXIT ST LAURENT, (R) ST LAURENT, (R) INDUSTRIAL TO INDUSTRIAL GARAGE."
+      },
+      {
+        "k": "stop",
+        "time": "19:45",
+        "at": "Industrial Garage"
+      }
+    ],
+    "tg": "0",
+    "source": "JANPRW27 reduced week run guide"
+  },
+  {
+    "id": "074002",
+    "run": "74-02",
+    "day": "Reduced Week",
+    "effective": "December 21, 2026",
+    "type": "",
+    "routes": [
+      "63",
+      "73",
+      "74",
+      "75",
+      "99",
+      "283"
+    ],
+    "items": [
+      {
+        "k": "note",
+        "t": "Conduct Post Trip Checks at the End of Each Trip and at the End of the Line"
+      },
+      {
+        "k": "stop",
+        "time": "05:00",
+        "at": "Industrial Garage",
+        "tag": "Sign-on"
+      },
+      {
+        "k": "stop",
+        "time": "05:10",
+        "at": "Industrial Garage"
+      },
+      {
+        "k": "dir",
+        "t": "(R) ROADWAY TO BELFAST, (L) BELFAST, (L) TRAIN YARDS, (R) TERMINAL, CONTINUE TERMINAL TO RIVERSIDE, (L) RIVERSIDE, FOLLOW RAMP TO QUEENSWAY WEST, EXIT PARKDALE, (R) PARKDALE, (L) SCOTT, (R) INTO TUNNEYS STATION."
+      },
+      {
+        "k": "trip",
+        "route": "73",
+        "to": "Limebank Station",
+        "no": 1,
+        "stops": [
+          [
+            "05:35",
+            "Tunney's Station F"
+          ],
+          [
+            "05:39",
+            "Westboro A"
+          ],
+          [
+            "05:41",
+            "Richmond/Golden"
+          ],
+          [
+            "05:50",
+            "Lincoln Fields Station 3B"
+          ],
+          [
+            "05:52",
+            "Queensway Station 1A"
+          ],
+          [
+            "05:59",
+            "Baseline Station 1D"
+          ],
+          [
+            "06:08",
+            "Fallowfield Station A"
+          ],
+          [
+            "06:17",
+            "RCMP"
+          ],
+          [
+            "06:19",
+            "Leikin"
+          ],
+          [
+            "06:31",
+            "Riverview Park & Ride A"
+          ],
+          [
+            "06:42",
+            "Limebank Station C"
+          ]
+        ]
+      },
+      {
+        "k": "trip",
+        "route": "73",
+        "to": "Fallowfield Station",
+        "no": 2,
+        "stops": [
+          [
+            "06:46",
+            "Limebank Station G"
+          ],
+          [
+            "07:00",
+            "Leikin"
+          ],
+          [
+            "07:02",
+            "RCMP"
+          ],
+          [
+            "07:15",
+            "Fallowfield Station B"
+          ]
+        ],
+        "notes": [
+          "Note:At Limebak Station, layup at assigned pick-up stop."
+        ]
+      },
+      {
+        "k": "dir",
+        "t": "TRANSITWAY SOUTH TO BARRHAVEN CENTRE."
+      },
+      {
+        "k": "trip",
+        "route": "99",
+        "to": "Limebank Station",
+        "no": 3,
+        "stops": [
+          [
+            "07:27",
+            "Barrhaven Ctr B"
+          ],
+          [
+            "07:34",
+            "Nepean Woods A"
+          ],
+          [
+            "07:40",
+            "River/Borbridge"
+          ],
+          [
+            "07:48",
+            "Canyon Walk"
+          ],
+          [
+            "08:04",
+            "Limebank Station C"
+          ]
+        ]
+      },
+      {
+        "k": "trip",
+        "route": "99",
+        "to": "Barrhaven Ctr",
+        "no": 4,
+        "stops": [
+          [
+            "08:06",
+            "Limebank Station F"
+          ],
+          [
+            "08:13",
+            "Canyon Walk"
+          ],
+          [
+            "08:26",
+            "Nepean Woods B"
+          ],
+          [
+            "08:34",
+            "Barrhaven Ctr A"
+          ]
+        ],
+        "notes": [
+          "Note:At Limebak Station, layup at assigned pick-up stop."
+        ]
+      },
+      {
+        "k": "relief",
+        "time": "08:34",
+        "at": "Barrhaven Ctr A"
+      },
+      {
+        "k": "dir",
+        "t": "TRANSITWAY NORTH, (R) MARKETPLACE, (L) RIOCAN, (R) STRANDHERD, EARL ARMSTRONG, (R) LIMEBANK, (R) INTO LIMEBANK STATION."
+      },
+      {
+        "k": "trip",
+        "route": "74",
+        "to": "Tunney's Station",
+        "no": 5,
+        "stops": [
+          [
+            "09:50",
+            "Limebank Station H"
+          ],
+          [
+            "09:57",
+            "Riverview Park & Ride B"
+          ],
+          [
+            "10:03",
+            "Nepean Woods B"
+          ],
+          [
+            "10:12",
+            "Fallowfield Station B"
+          ],
+          [
+            "10:23",
+            "Baseline Station 2B"
+          ],
+          [
+            "10:30",
+            "Queensway Station 2A"
+          ],
+          [
+            "10:32",
+            "Lincoln Fields Station 2A"
+          ],
+          [
+            "10:39",
+            "Westboro B"
+          ],
+          [
+            "10:47",
+            "Tunney's Station C"
+          ]
+        ],
+        "notes": [
+          "Note:At Limebak Station, layup at assigned pick-up stop."
+        ]
+      },
+      {
+        "k": "trip",
+        "route": "74",
+        "to": "Limebank Station",
+        "no": 6,
+        "stops": [
+          [
+            "10:51",
+            "Tunney's Station F"
+          ],
+          [
+            "10:55",
+            "Westboro A"
+          ],
+          [
+            "11:03",
+            "Lincoln Fields Station 1B"
+          ],
+          [
+            "11:05",
+            "Queensway Station 1A"
+          ],
+          [
+            "11:12",
+            "Baseline Station 1D"
+          ],
+          [
+            "11:23",
+            "Fallowfield Station A"
+          ],
+          [
+            "11:32",
+            "Nepean Woods A"
+          ],
+          [
+            "11:37",
+            "Riverview Park & Ride A"
+          ],
+          [
+            "11:53",
+            "Limebank Station C"
+          ]
+        ]
+      },
+      {
+        "k": "trip",
+        "route": "74",
+        "to": "Tunney's Station",
+        "no": 7,
+        "stops": [
+          [
+            "12:05",
+            "Limebank Station H"
+          ],
+          [
+            "12:12",
+            "Riverview Park & Ride B"
+          ],
+          [
+            "12:18",
+            "Nepean Woods B"
+          ],
+          [
+            "12:27",
+            "Fallowfield Station B"
+          ],
+          [
+            "12:38",
+            "Baseline Station 2B"
+          ],
+          [
+            "12:45",
+            "Queensway Station 2A"
+          ],
+          [
+            "12:47",
+            "Lincoln Fields Station 2A"
+          ],
+          [
+            "12:54",
+            "Westboro B"
+          ],
+          [
+            "13:02",
+            "Tunney's Station C"
+          ]
+        ],
+        "notes": [
+          "Note:At Limebak Station, layup at assigned pick-up stop."
+        ]
+      },
+      {
+        "k": "relief",
+        "time": "13:02",
+        "at": "Tunney's Station C"
+      },
+      {
+        "k": "trip",
+        "route": "74",
+        "to": "Limebank Station",
+        "no": 8,
+        "stops": [
+          [
+            "13:06",
+            "Tunney's Station F"
+          ],
+          [
+            "13:10",
+            "Westboro A"
+          ],
+          [
+            "13:18",
+            "Lincoln Fields Station 1B"
+          ],
+          [
+            "13:20",
+            "Queensway Station 1A"
+          ],
+          [
+            "13:27",
+            "Baseline Station 1D"
+          ],
+          [
+            "13:38",
+            "Fallowfield Station A"
+          ],
+          [
+            "13:47",
+            "Nepean Woods A"
+          ],
+          [
+            "13:52",
+            "Riverview Park & Ride A"
+          ],
+          [
+            "14:08",
+            "Limebank Station C"
+          ]
+        ]
+      },
+      {
+        "k": "trip",
+        "route": "74",
+        "to": "Tunney's Station",
+        "no": 9,
+        "stops": [
+          [
+            "14:19",
+            "Limebank Station H"
+          ],
+          [
+            "14:26",
+            "Riverview Park & Ride B"
+          ],
+          [
+            "14:32",
+            "Nepean Woods B"
+          ],
+          [
+            "14:41",
+            "Fallowfield Station B"
+          ],
+          [
+            "14:53",
+            "Baseline Station 2B"
+          ],
+          [
+            "15:00",
+            "Queensway Station 2A"
+          ],
+          [
+            "15:02",
+            "Lincoln Fields Station 2A"
+          ],
+          [
+            "15:09",
+            "Westboro B"
+          ],
+          [
+            "15:17",
+            "Tunney's Station C"
+          ]
+        ],
+        "notes": [
+          "Note:At Limebak Station, layup at assigned pick-up stop."
+        ]
+      },
+      {
+        "k": "relief",
+        "time": "15:17",
+        "at": "Tunney's Station C"
+      },
+      {
+        "k": "trip",
+        "route": "75",
+        "to": "Minto Rec Centre",
+        "no": 10,
+        "stops": [
+          [
+            "15:23",
+            "Tunney's Station F"
+          ],
+          [
+            "15:28",
+            "Westboro A"
+          ],
+          [
+            "15:36",
+            "Lincoln Fields Station 1B"
+          ],
+          [
+            "15:46",
+            "Baseline Station 1D"
+          ],
+          [
+            "15:58",
+            "Fallowfield Station A"
+          ],
+          [
+            "16:07",
+            "Barrhaven Ctr A"
+          ],
+          [
+            "16:16",
+            "Kilmarnck"
+          ],
+          [
+            "16:33",
+            "Minto Rec Centre"
+          ]
+        ]
+      },
+      {
+        "k": "dir",
+        "t": "(R) CAMBRIAN, (R) LONGFIELDS, (L) PRINCE OF WALES, (R) VIMY MEMORIAL BRIDGE, EARL ARMSTRONG,(R) INTO LIMEBANK STAT."
+      },
+      {
+        "k": "trip",
+        "route": "283",
+        "to": "Munster/Flewellyn",
+        "no": 11,
+        "stops": [
+          [
+            "16:57",
+            "Limebank Station A"
+          ],
+          [
+            "17:04",
+            "Riverview Park & Ride B"
+          ],
+          [
+            "17:37",
+            "McBean / Perth"
+          ],
+          [
+            "17:54",
+            "Munster/Flewellyn"
+          ]
+        ],
+        "notes": [
+          "Note:At Limebak Station, layup at assigned pick-up stop."
+        ]
+      },
+      {
+        "k": "trip",
+        "route": "63",
+        "to": "Tunney's Station",
+        "no": 12,
+        "stops": [
+          [
+            "18:25",
+            "Innovation P&R A"
+          ],
+          [
+            "18:32",
+            "Maxwell Bridge/ March Road"
+          ],
+          [
+            "18:41",
+            "Innovation P&R B"
+          ],
+          [
+            "18:45",
+            "Legget/Terry Fox"
+          ],
+          [
+            "18:58",
+            "Eagleson Park & Ride A"
+          ],
+          [
+            "19:16",
+            "Lincoln Fields Station 2A"
+          ],
+          [
+            "19:30",
+            "Tunney's Station C"
+          ]
+        ]
+      },
+      {
+        "k": "note",
+        "t": "Conduct Post Trip Checks at the End of Each Trip and at the End of the Line"
+      },
+      {
+        "k": "dir",
+        "t": "ROADWAY TO SCOTT, (L) SCOTT, (R) PARKDALE, (L) RAMP TO QUEENSWAY EAST, EXIT ST.LAURENT BLVD., (R) ST.LAURENT, (R) INDUSTRIAL TO DEPOT."
+      },
+      {
+        "k": "stop",
+        "time": "19:52",
+        "at": "Industrial Garage"
+      }
+    ],
+    "tg": "0",
+    "source": "JANPRW27 reduced week run guide"
+  }
+]

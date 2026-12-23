@@ -1,0 +1,669 @@
+[
+  {
+    "id": "039006",
+    "run": "39-06",
+    "day": "Reduced Week",
+    "effective": "December 21, 2026",
+    "type": "",
+    "routes": [
+      "39",
+      "42",
+      "88",
+      "138"
+    ],
+    "items": [
+      {
+        "k": "note",
+        "t": "Conduct Post Trip Checks at the End of Each Trip and at the End of the Line"
+      },
+      {
+        "k": "stop",
+        "time": "06:15",
+        "at": "Industrial Garage",
+        "tag": "Sign-on"
+      },
+      {
+        "k": "stop",
+        "time": "06:25",
+        "at": "Industrial Garage"
+      },
+      {
+        "k": "dir",
+        "t": "(L) INDUSTRIAL, INNES, (L) BLAIR, (L) ROADWAY TO GLOUCESTER CENTRE, (L) BUSES ONLY ROADWAY, (R) ROADWAY TO LOCAL PLATFORM."
+      },
+      {
+        "k": "trip",
+        "route": "42",
+        "to": "Hurdman Station",
+        "no": 1,
+        "stops": [
+          [
+            "06:40",
+            "Blair Station G"
+          ],
+          [
+            "06:47",
+            "Cyrville / Maxime"
+          ],
+          [
+            "06:52",
+            "DND Startop"
+          ],
+          [
+            "06:59",
+            "Roadway at Belfast"
+          ],
+          [
+            "07:07",
+            "Hurdman Station B"
+          ]
+        ]
+      },
+      {
+        "k": "trip",
+        "route": "88",
+        "to": "Bayshore Station",
+        "no": 2,
+        "stops": [
+          [
+            "07:10",
+            "Hurdman Station C"
+          ],
+          [
+            "07:15",
+            "Billings Bridge Station 1A"
+          ],
+          [
+            "07:27",
+            "Merivale/Baseline"
+          ],
+          [
+            "07:38",
+            "Algonquin Main entrance"
+          ],
+          [
+            "07:42",
+            "Baseline Station 2A"
+          ],
+          [
+            "07:53",
+            "Queensway Carleton Hospital"
+          ],
+          [
+            "08:07",
+            "Bayshore Station B"
+          ]
+        ]
+      },
+      {
+        "k": "trip",
+        "route": "88",
+        "to": "Hurdman Station",
+        "no": 3,
+        "stops": [
+          [
+            "08:13",
+            "Bayshore Station C"
+          ],
+          [
+            "08:19",
+            "Queensway Carleton Hospital"
+          ],
+          [
+            "08:32",
+            "Baseline Station 1A"
+          ],
+          [
+            "08:37",
+            "Algonquin Main entrance"
+          ],
+          [
+            "08:47",
+            "Merivale/Baseline"
+          ],
+          [
+            "09:00",
+            "Billings Bridge Station 2A"
+          ],
+          [
+            "09:15",
+            "Hurdman Station B"
+          ]
+        ]
+      },
+      {
+        "k": "relief",
+        "time": "09:15",
+        "at": "Hurdman Station B"
+      },
+      {
+        "k": "trip",
+        "route": "88",
+        "to": "Baseline Station",
+        "no": 4,
+        "stops": [
+          [
+            "09:32",
+            "Hurdman Station C"
+          ],
+          [
+            "09:37",
+            "Billings Bridge Station 1A"
+          ],
+          [
+            "09:49",
+            "Merivale/Baseline"
+          ],
+          [
+            "10:00",
+            "Algonquin Main entrance"
+          ],
+          [
+            "10:03",
+            "Baseline Station 2A"
+          ]
+        ]
+      },
+      {
+        "k": "trip",
+        "route": "88",
+        "to": "Hurdman Station",
+        "no": 5,
+        "stops": [
+          [
+            "10:16",
+            "Baseline Station 1A"
+          ],
+          [
+            "10:21",
+            "Algonquin Main entrance"
+          ],
+          [
+            "10:31",
+            "Merivale/Baseline"
+          ],
+          [
+            "10:43",
+            "Billings Bridge Station 2A"
+          ],
+          [
+            "10:55",
+            "Hurdman Station B"
+          ]
+        ]
+      },
+      {
+        "k": "trip",
+        "route": "88",
+        "to": "Baseline Station",
+        "no": 6,
+        "stops": [
+          [
+            "11:01",
+            "Hurdman Station C"
+          ],
+          [
+            "11:06",
+            "Billings Bridge Station 1A"
+          ],
+          [
+            "11:18",
+            "Merivale/Baseline"
+          ],
+          [
+            "11:29",
+            "Algonquin Main entrance"
+          ],
+          [
+            "11:32",
+            "Baseline Station 2A"
+          ]
+        ]
+      },
+      {
+        "k": "relief",
+        "time": "11:32",
+        "at": "Baseline Station 2A"
+      },
+      {
+        "k": "dir",
+        "t": "(L) WOODROFFE, QUENNSWAY EAST, HIGHWAY 174 EAST, FOLLOW RAMP TO PLACE D ORLEANS, CROSS PLACE D ORLEANS DRIVE INTO PLACE D ORLEANS STATION."
+      },
+      {
+        "k": "trip",
+        "route": "138",
+        "to": "Hiawatha",
+        "no": 7,
+        "stops": [
+          [
+            "12:40",
+            "Place d'Orleans Station E"
+          ],
+          [
+            "12:50",
+            "Jeanne D'Arc / Hwy 174 4B"
+          ],
+          [
+            "12:57",
+            "Hiawatha"
+          ]
+        ]
+      },
+      {
+        "k": "trip",
+        "route": "138",
+        "to": "Place d'Orleans Station",
+        "no": 8,
+        "stops": [
+          [
+            "13:00",
+            "Hiawatha"
+          ],
+          [
+            "13:07",
+            "Jeanne D'Arc / Hwy 174 3A"
+          ],
+          [
+            "13:19",
+            "Place d'Orleans Station B"
+          ]
+        ]
+      },
+      {
+        "k": "trip",
+        "route": "138",
+        "to": "Hiawatha",
+        "no": 9,
+        "stops": [
+          [
+            "13:40",
+            "Place d'Orleans Station E"
+          ],
+          [
+            "13:50",
+            "Jeanne D'Arc / Hwy 174 4B"
+          ],
+          [
+            "13:57",
+            "Hiawatha"
+          ]
+        ]
+      },
+      {
+        "k": "trip",
+        "route": "138",
+        "to": "Place d'Orleans Station",
+        "no": 10,
+        "stops": [
+          [
+            "14:00",
+            "Hiawatha"
+          ],
+          [
+            "14:07",
+            "Jeanne D'Arc / Hwy 174 3A"
+          ],
+          [
+            "14:19",
+            "Place d'Orleans Station B"
+          ]
+        ]
+      },
+      {
+        "k": "dir",
+        "t": "(R) PLACE D ORLEANS DRIVE, (L) CHAMPLAIN, FOLLOW RAMP TO HIGHWAY 174 WEST, EXIT BLAIR, CONTINUE ROADWAY INTO GLOUCESTER CENTRE, (L) ROADWAY TO BLAIR STATION."
+      },
+      {
+        "k": "trip",
+        "route": "39",
+        "to": "Millennium Prk",
+        "no": 11,
+        "stops": [
+          [
+            "14:55",
+            "Blair Station D"
+          ],
+          [
+            "15:06",
+            "Place d'Orleans Station B"
+          ],
+          [
+            "15:11",
+            "Trim Park & Ride 1A"
+          ],
+          [
+            "15:15",
+            "Taylor Creek/Lacolle"
+          ],
+          [
+            "15:32",
+            "Millennium Prk A"
+          ]
+        ]
+      },
+      {
+        "k": "trip",
+        "route": "39",
+        "to": "Blair Station",
+        "no": 12,
+        "stops": [
+          [
+            "15:39",
+            "Millennium Prk B"
+          ],
+          [
+            "15:47",
+            "Valin / Provence"
+          ],
+          [
+            "15:55",
+            "Taylor Creek/Lacolle"
+          ],
+          [
+            "15:58",
+            "Trim Park & Ride 2A"
+          ],
+          [
+            "16:05",
+            "Place d'Orleans Station E"
+          ],
+          [
+            "16:07",
+            "Orleans Park & Ride F"
+          ],
+          [
+            "16:21",
+            "Blair Station C"
+          ]
+        ]
+      },
+      {
+        "k": "relief",
+        "time": "16:21",
+        "at": "Blair Station C"
+      },
+      {
+        "k": "trip",
+        "route": "39",
+        "to": "Millennium Prk",
+        "no": 13,
+        "stops": [
+          [
+            "16:24",
+            "Blair Station D"
+          ],
+          [
+            "16:36",
+            "Place d'Orleans Station B"
+          ],
+          [
+            "16:41",
+            "Trim Park & Ride 1A"
+          ],
+          [
+            "16:58",
+            "Millennium Prk A"
+          ]
+        ]
+      },
+      {
+        "k": "dir",
+        "t": "MILLENNIUM, (R) TRIM, (R) INTO TRIM PARK AND RIDE."
+      },
+      {
+        "k": "trip",
+        "route": "39",
+        "to": "Blair Station",
+        "no": 14,
+        "stops": [
+          [
+            "17:14",
+            "Trim Park & Ride 2A"
+          ],
+          [
+            "17:21",
+            "Place d'Orleans Station E"
+          ],
+          [
+            "17:24",
+            "Orleans Park & Ride F"
+          ],
+          [
+            "17:36",
+            "Blair Station C"
+          ]
+        ]
+      },
+      {
+        "k": "trip",
+        "route": "39",
+        "to": "Millennium Prk",
+        "no": 15,
+        "stops": [
+          [
+            "17:41",
+            "Blair Station D"
+          ],
+          [
+            "17:53",
+            "Place d'Orleans Station B"
+          ],
+          [
+            "17:58",
+            "Trim Park & Ride 1A"
+          ],
+          [
+            "18:15",
+            "Millennium Prk A"
+          ]
+        ]
+      },
+      {
+        "k": "dir",
+        "t": "MILLENNIUM, (R) TRIM, (R) INTO TRIM PARK AND RIDE."
+      },
+      {
+        "k": "trip",
+        "route": "39",
+        "to": "Blair Station",
+        "no": 16,
+        "stops": [
+          [
+            "18:40",
+            "Trim Park & Ride 2A"
+          ],
+          [
+            "18:47",
+            "Place d'Orleans Station E"
+          ],
+          [
+            "18:50",
+            "Orleans Park & Ride F"
+          ],
+          [
+            "19:02",
+            "Blair Station C"
+          ]
+        ]
+      },
+      {
+        "k": "trip",
+        "route": "39",
+        "to": "Trim Park & Ride",
+        "no": 17,
+        "stops": [
+          [
+            "19:07",
+            "Blair Station D"
+          ],
+          [
+            "19:19",
+            "Place d'Orleans Station B"
+          ],
+          [
+            "19:24",
+            "Trim Park & Ride 1A"
+          ]
+        ]
+      },
+      {
+        "k": "trip",
+        "route": "39",
+        "to": "Blair Station",
+        "no": 18,
+        "stops": [
+          [
+            "19:41",
+            "Trim Park & Ride 2A"
+          ],
+          [
+            "19:48",
+            "Place d'Orleans Station E"
+          ],
+          [
+            "19:51",
+            "Orleans Park & Ride F"
+          ],
+          [
+            "20:03",
+            "Blair Station C"
+          ]
+        ]
+      },
+      {
+        "k": "note",
+        "t": "Conduct Post Trip Checks at the End of Each Trip and at the End of the Line"
+      },
+      {
+        "k": "dir",
+        "t": "(R) ROADWAY TO BLAIR, (R) BLAIR, (R) INNES, INDUSTRIAL, (R) INTO INDUSTRIAL DEPOT."
+      },
+      {
+        "k": "stop",
+        "time": "20:18",
+        "at": "Industrial Garage"
+      }
+    ],
+    "tg": "0",
+    "source": "JANPRW27 reduced week run guide"
+  },
+  {
+    "id": "724010",
+    "run": "724-10",
+    "day": "Reduced Week",
+    "effective": "December 21, 2026",
+    "type": "60DD",
+    "routes": [
+      "109",
+      "566"
+    ],
+    "items": [
+      {
+        "k": "note",
+        "t": "Conduct Post Trip Checks at the End of Each Trip and at the End of the Line"
+      },
+      {
+        "k": "stop",
+        "time": "13:37",
+        "at": "Industrial Garage",
+        "tag": "Sign-on"
+      },
+      {
+        "k": "stop",
+        "time": "13:47",
+        "at": "Industrial Garage"
+      },
+      {
+        "k": "dir",
+        "t": "CALL CONTROL."
+      },
+      {
+        "k": "trip",
+        "route": "109",
+        "to": "Extra End",
+        "no": 1,
+        "stops": [
+          [
+            "13:48",
+            "Extra Start"
+          ],
+          [
+            "14:53",
+            "Extra End"
+          ]
+        ]
+      },
+      {
+        "k": "trip",
+        "route": "566",
+        "to": "Tunney's Station",
+        "no": 2,
+        "stops": [
+          [
+            "15:03",
+            "Murmansk Run"
+          ],
+          [
+            "15:30",
+            "Tunney's Station C"
+          ]
+        ]
+      },
+      {
+        "k": "dir",
+        "t": "TRANSITWAY W, PARKWAY, (L) TRANSITWAY, FOLLOW RAMP TO QUEENSWAY WEST, EXIT MOODIE NORTH, (L) CARLING, (L) NORTHERN ACCESS, (L) NORTH RING ROAD, (R) DISCOVERY DRIVE TO SCHEDULE."
+      },
+      {
+        "k": "trip",
+        "route": "566",
+        "to": "Tunney's Station",
+        "no": 3,
+        "stops": [
+          [
+            "16:14",
+            "Murmansk Run"
+          ],
+          [
+            "16:41",
+            "Tunney's Station C"
+          ]
+        ]
+      },
+      {
+        "k": "dir",
+        "t": "TRANSITWAY W, PARKWAY, (L) TRANSITWAY, FOLLOW RAMP TO QUEENSWAY WEST, EXIT MOODIE NORTH, (L) CARLING, (L) NORTHERN ACCESS, (L) NORTH RING ROAD, (R) DISCOVERY DRIVE TO SCHEDULE."
+      },
+      {
+        "k": "trip",
+        "route": "566",
+        "to": "Tunney's Station",
+        "no": 4,
+        "stops": [
+          [
+            "17:12",
+            "Murmansk Run"
+          ],
+          [
+            "17:39",
+            "Tunney's Station C"
+          ]
+        ]
+      },
+      {
+        "k": "note",
+        "t": "Conduct Post Trip Checks at the End of Each Trip and at the End of the Line"
+      },
+      {
+        "k": "dir",
+        "t": "ROADWAY TO SCOTT, (L) SCOTT, (R) PARKDALE, (L) RAMP TO QUEENSWAY EAST, EXIT ST.LAURENT BLVD., (R) ST.LAURENT, (R) INDUSTRIAL TO DEPOT."
+      },
+      {
+        "k": "stop",
+        "time": "18:06",
+        "at": "Industrial Garage"
+      }
+    ],
+    "tg": "4",
+    "source": "JANPRW27 reduced week run guide"
+  }
+]

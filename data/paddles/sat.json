@@ -1,0 +1,1235 @@
+[
+  {
+    "id": "105002",
+    "run": "105-02",
+    "day": "Saturday",
+    "effective": "December 26, 2026",
+    "type": "60",
+    "routes": [
+      "11",
+      "30",
+      "34",
+      "35",
+      "38",
+      "42",
+      "105"
+    ],
+    "items": [
+      {
+        "k": "note",
+        "t": "Conduct Post Trip Checks at the End of Each Trip and at the End of the Line"
+      },
+      {
+        "k": "stop",
+        "time": "06:51",
+        "at": "Industrial Garage",
+        "tag": "Sign-on"
+      },
+      {
+        "k": "stop",
+        "time": "07:01",
+        "at": "Industrial Garage"
+      },
+      {
+        "k": "dir",
+        "t": "(R) ROADWAY TO BELFAST, (L) BELFAST, (L) TRAINYARDS DRIVE, (R) TERMINAL, (R) BUSES ONLY ROADWAY TO TRANSITWAY, (L) TRANSITWAY, (L) TRANSITWAY SOUTH, FOLLOW RAMP TO HUNT CLUB WEST, (R) HUNT CLUB, (L) AIRPORT PARKWAY, EXIT UPLANDS, (R) UPLANDS, (R) ROADWAY INTO EY CENTRE TO UPLANDS STATION."
+      },
+      {
+        "k": "trip",
+        "route": "105",
+        "to": "St Laurent Station",
+        "no": 1,
+        "stops": [
+          [
+            "07:27",
+            "Uplands Bus Stop A"
+          ],
+          [
+            "07:30",
+            "Airport / Aéroport A"
+          ],
+          [
+            "07:35",
+            "South Keys Station A"
+          ],
+          [
+            "07:37",
+            "Greenboro Station A"
+          ],
+          [
+            "07:42",
+            "Billings Bridge Stn 2A"
+          ],
+          [
+            "07:49",
+            "Hurdman Station B"
+          ],
+          [
+            "07:58",
+            "St Laurent Station B"
+          ]
+        ]
+      },
+      {
+        "k": "trip",
+        "route": "105",
+        "to": "Uplands Bus Stop",
+        "no": 2,
+        "stops": [
+          [
+            "08:11",
+            "St Laurent Station A"
+          ],
+          [
+            "08:19",
+            "Hurdman Station C"
+          ],
+          [
+            "08:24",
+            "Billings Bridge Stn 1A"
+          ],
+          [
+            "08:29",
+            "Greenboro Station B"
+          ],
+          [
+            "08:30",
+            "South Keys Station D"
+          ],
+          [
+            "08:40",
+            "Airport / Aéroport A"
+          ],
+          [
+            "08:45",
+            "Uplands Bus Stop A"
+          ]
+        ]
+      },
+      {
+        "k": "trip",
+        "route": "105",
+        "to": "St Laurent Station",
+        "no": 3,
+        "stops": [
+          [
+            "08:57",
+            "Uplands Bus Stop A"
+          ],
+          [
+            "09:00",
+            "Airport / Aéroport A"
+          ],
+          [
+            "09:05",
+            "South Keys Station A"
+          ],
+          [
+            "09:07",
+            "Greenboro Station A"
+          ],
+          [
+            "09:12",
+            "Billings Bridge Stn 2A"
+          ],
+          [
+            "09:19",
+            "Hurdman Station B"
+          ],
+          [
+            "09:28",
+            "St Laurent Station B"
+          ]
+        ]
+      },
+      {
+        "k": "trip",
+        "route": "105",
+        "to": "Uplands Bus Stop",
+        "no": 4,
+        "stops": [
+          [
+            "09:41",
+            "St Laurent Station A"
+          ],
+          [
+            "09:49",
+            "Hurdman Station C"
+          ],
+          [
+            "09:54",
+            "Billings Bridge Stn 1A"
+          ],
+          [
+            "09:59",
+            "Greenboro Station B"
+          ],
+          [
+            "10:00",
+            "South Keys Station D"
+          ],
+          [
+            "10:10",
+            "Airport / Aéroport A"
+          ],
+          [
+            "10:15",
+            "Uplands Bus Stop A"
+          ]
+        ]
+      },
+      {
+        "k": "trip",
+        "route": "105",
+        "to": "St Laurent Station",
+        "no": 5,
+        "stops": [
+          [
+            "10:27",
+            "Uplands Bus Stop A"
+          ],
+          [
+            "10:30",
+            "Airport / Aéroport A"
+          ],
+          [
+            "10:36",
+            "South Keys Station A"
+          ],
+          [
+            "10:38",
+            "Greenboro Station A"
+          ],
+          [
+            "10:43",
+            "Billings Bridge Stn 2A"
+          ],
+          [
+            "10:50",
+            "Hurdman Station B"
+          ],
+          [
+            "11:00",
+            "St Laurent Station B"
+          ]
+        ]
+      },
+      {
+        "k": "dir",
+        "t": "CONTINUE ROADWAY, FOLLOW RAMP TO LOWER LEVEL, (L) RAMP TO ST.LAURENT, (L) ST.LAURENT, FOLLOW RAMP TO 417 EAST, CONTINUWE 174 EAST, EXIT BLAIR, (R) BLAIR, (L) ROADWAY TO GLOUCESTER CENTRE, (L) BUSES ONLY ROADWAY TO LOCAL PLATFORM OF BLAIR STATION."
+      },
+      {
+        "k": "relief",
+        "time": "11:15",
+        "at": "Blair Station B"
+      },
+      {
+        "k": "trip",
+        "route": "38",
+        "to": "Trim Park & Ride",
+        "no": 6,
+        "stops": [
+          [
+            "11:25",
+            "Blair Station B"
+          ],
+          [
+            "11:33",
+            "Jeanne D'Arc / Hwy 174 1A"
+          ],
+          [
+            "11:41",
+            "Place d'Orleans Station B"
+          ],
+          [
+            "11:46",
+            "Jeanne D'Arc / Tenth Line"
+          ],
+          [
+            "11:57",
+            "Trim Park & Ride 1A"
+          ]
+        ]
+      },
+      {
+        "k": "trip",
+        "route": "38",
+        "to": "Blair Station",
+        "no": 7,
+        "stops": [
+          [
+            "12:00",
+            "Trim Park & Ride 2A"
+          ],
+          [
+            "12:05",
+            "Jeanne D'Arc / Tenth Line"
+          ],
+          [
+            "12:10",
+            "Place d'Orleans Station E"
+          ],
+          [
+            "12:17",
+            "Jeanne D'Arc / Hwy 174 2A"
+          ],
+          [
+            "12:27",
+            "Blair Station C"
+          ]
+        ]
+      },
+      {
+        "k": "trip",
+        "route": "42",
+        "to": "Hurdman Station",
+        "no": 8,
+        "stops": [
+          [
+            "12:36",
+            "Blair Station G"
+          ],
+          [
+            "12:42",
+            "Cyrville / Maxime"
+          ],
+          [
+            "12:48",
+            "DND Startop"
+          ],
+          [
+            "12:53",
+            "Roadway at Belfast"
+          ],
+          [
+            "13:01",
+            "Hurdman Station B"
+          ]
+        ]
+      },
+      {
+        "k": "trip",
+        "route": "42",
+        "to": "Blair Station",
+        "no": 9,
+        "stops": [
+          [
+            "13:09",
+            "Hurdman Station D"
+          ],
+          [
+            "13:15",
+            "Roadway at Belfast"
+          ],
+          [
+            "13:21",
+            "DND Startop"
+          ],
+          [
+            "13:26",
+            "Cyrville / Maxime"
+          ],
+          [
+            "13:36",
+            "Blair Station C"
+          ]
+        ]
+      },
+      {
+        "k": "relief",
+        "time": "13:36",
+        "at": "Blair Station C"
+      },
+      {
+        "k": "trip",
+        "route": "34",
+        "to": "Renaud/Saddleridge",
+        "no": 10,
+        "stops": [
+          [
+            "13:47",
+            "Blair Station D"
+          ],
+          [
+            "13:57",
+            "Jeanne D'Arc / Hwy 174 1A"
+          ],
+          [
+            "14:02",
+            "Orleans/Jeanne D'Arc"
+          ],
+          [
+            "14:08",
+            "Innes / Orleans"
+          ],
+          [
+            "14:15",
+            "Chapel Hill / P & R A"
+          ],
+          [
+            "14:19",
+            "Renaud/Saddleridge"
+          ]
+        ]
+      },
+      {
+        "k": "trip",
+        "route": "34",
+        "to": "Blair Station",
+        "no": 11,
+        "stops": [
+          [
+            "14:20",
+            "Renaud/Saddleridge"
+          ],
+          [
+            "14:26",
+            "Chapel Hill / P&R B"
+          ],
+          [
+            "14:31",
+            "Orleans/Innes"
+          ],
+          [
+            "14:36",
+            "Orleans/Jeanne D'Arc"
+          ],
+          [
+            "14:41",
+            "Jeanne D'Arc / Hwy 174 2A"
+          ],
+          [
+            "14:54",
+            "Blair Station C"
+          ]
+        ]
+      },
+      {
+        "k": "trip",
+        "route": "35",
+        "to": "Sweet Valley / Tenth Line",
+        "no": 12,
+        "stops": [
+          [
+            "15:09",
+            "Blair Station D"
+          ],
+          [
+            "15:19",
+            "Jeanne D'Arc / Hwy 174 1B"
+          ],
+          [
+            "15:23",
+            "Place d'Orleans Station B"
+          ],
+          [
+            "15:29",
+            "Tenth Line/Charlemagne"
+          ],
+          [
+            "15:32",
+            "Charlemagne / Bottriel"
+          ],
+          [
+            "15:47",
+            "Harvest Valley / Lakeridge"
+          ],
+          [
+            "15:51",
+            "Sweet Valley / Tenth Line"
+          ]
+        ]
+      },
+      {
+        "k": "dir",
+        "t": "DO NOT LAYUP AT SWEET VALLEY DRIVE. TURN (L) TENTH LINE, CONTINUE FOR 350 METERS TO NEW PAVED LAY-UP LOCATION.PLEASE WAIT ACCESS TIME ON TENTH LINE. ALLOW 1 MINUTE TO START OF NEXT TRIP. CONTINUE TENTH LINE, (L) SWEETVALLEY TO SCHEDULE."
+      },
+      {
+        "k": "trip",
+        "route": "35",
+        "to": "Blair Station",
+        "no": 13,
+        "stops": [
+          [
+            "15:53",
+            "Sweet Valley / Tenth Line"
+          ],
+          [
+            "15:58",
+            "Harvest Valley / Lakeridge"
+          ],
+          [
+            "16:09",
+            "Charlemagne / Bottriel"
+          ],
+          [
+            "16:12",
+            "Tenth Line/Charlemagne"
+          ],
+          [
+            "16:20",
+            "Place d'Orleans Station E"
+          ],
+          [
+            "16:22",
+            "Orleans Park & Ride F"
+          ],
+          [
+            "16:25",
+            "Jeanne D'Arc / Hwy 174 2A"
+          ],
+          [
+            "16:37",
+            "Blair Station C"
+          ]
+        ]
+      },
+      {
+        "k": "trip",
+        "route": "30",
+        "to": "Millennium Prk",
+        "no": 14,
+        "stops": [
+          [
+            "16:45",
+            "Blair Station D"
+          ],
+          [
+            "16:53",
+            "Jeanne D'Arc / Hwy 174 1A"
+          ],
+          [
+            "17:01",
+            "Jeanne D'Arc / Innes"
+          ],
+          [
+            "17:08",
+            "Brian Coburn/Lakeridge EB"
+          ],
+          [
+            "17:17",
+            "Millennium Prk A"
+          ]
+        ]
+      },
+      {
+        "k": "trip",
+        "route": "30",
+        "to": "Blair Station",
+        "no": 15,
+        "stops": [
+          [
+            "17:21",
+            "Millennium Prk B"
+          ],
+          [
+            "17:28",
+            "Brian Coburn / Lakeridge"
+          ],
+          [
+            "17:35",
+            "Jeanne D'Arc / Innes"
+          ],
+          [
+            "17:43",
+            "Jeanne D'Arc / Hwy 174 2A"
+          ],
+          [
+            "17:54",
+            "Blair Station C"
+          ]
+        ]
+      },
+      {
+        "k": "relief",
+        "time": "17:54",
+        "at": "Blair Station"
+      },
+      {
+        "k": "dir",
+        "t": "(R) ROADWAY TO BLAIR, (R) BLAIR, (R) RAMP TO HWY 174 WEST,QUEENSWAY,EXIT NICHOLAS, (L) LAURIER, (R) ELGIN, (R) MACKENZIE KING BRIDGE TO ROUTE."
+      },
+      {
+        "k": "trip",
+        "route": "11",
+        "to": "Bayshore Station",
+        "no": 16,
+        "stops": [
+          [
+            "18:51",
+            "Laurier Station"
+          ],
+          [
+            "18:57",
+            "Parliament Station B"
+          ],
+          [
+            "19:09",
+            "Preston/Somerset"
+          ],
+          [
+            "19:21",
+            "Tunney's Station D"
+          ],
+          [
+            "19:27",
+            "Richmond/Golden"
+          ],
+          [
+            "19:38",
+            "Lincoln Mall"
+          ],
+          [
+            "19:43",
+            "Lincoln Fields Station 4B"
+          ],
+          [
+            "19:46",
+            "Lincoln Heights S/C"
+          ],
+          [
+            "19:55",
+            "Richmond/Holly Acres"
+          ],
+          [
+            "19:58",
+            "Bayshore Station B"
+          ]
+        ]
+      },
+      {
+        "k": "trip",
+        "route": "11",
+        "to": "Laurier Station",
+        "no": 17,
+        "stops": [
+          [
+            "20:12",
+            "Bayshore Station A"
+          ],
+          [
+            "20:21",
+            "Lincoln Mall"
+          ],
+          [
+            "20:25",
+            "Lincoln Fields Station 3B"
+          ],
+          [
+            "20:28",
+            "Lincoln Heights S/C"
+          ],
+          [
+            "20:34",
+            "Richmond/Golden"
+          ],
+          [
+            "20:45",
+            "Tunney's Station E"
+          ],
+          [
+            "20:52",
+            "Preston/Somerset"
+          ],
+          [
+            "21:02",
+            "Parliament Station A"
+          ],
+          [
+            "21:06",
+            "Laurier Station"
+          ]
+        ]
+      },
+      {
+        "k": "note",
+        "t": "Conduct Post Trip Checks at the End of Each Trip and at the End of the Line"
+      },
+      {
+        "k": "dir",
+        "t": "(R) LAURIER, (R) NICHOLAS, (L) RAMP TO NICHOLAS SOUTH, (L) NICHOLAS SOUTHBOUND, FOLLOW RAMP TO QUEENSWAY EAST, EXIT ST.LAURENT, (R) ST.LAURENT, (R) INDUSTRIAL, (R) INTO INDUSTRIAL DEPOT."
+      },
+      {
+        "k": "stop",
+        "time": "21:26",
+        "at": "Industrial Garage"
+      }
+    ],
+    "tg": "4",
+    "source": "JANPSA27 run guide (Saturday)"
+  },
+  {
+    "id": "007003",
+    "run": "7-03",
+    "day": "Saturday",
+    "effective": "December 26, 2026",
+    "type": "NI",
+    "routes": [
+      "7",
+      "20",
+      "24",
+      "30",
+      "34",
+      "35",
+      "41"
+    ],
+    "items": [
+      {
+        "k": "note",
+        "t": "Conduct Post Trip Checks at the End of Each Trip and at the End of the Line"
+      },
+      {
+        "k": "stop",
+        "time": "05:43",
+        "at": "Industrial Garage",
+        "tag": "Sign-on"
+      },
+      {
+        "k": "stop",
+        "time": "05:53",
+        "at": "Industrial Garage"
+      },
+      {
+        "k": "dir",
+        "t": "(R) ROADWAY TO BELFAST, (L) BELFAST, (L) TREMBLAY, (R) VANIER PARKWAY, (R) RAMP TO QUEENSWAY WEST, EXIT NICHOLAS, (L) MACK BRIDGE, (R) ELGIN, (R) RIDEAU TO RIDEAU CENTRE. NO LAY UP ON RIDEAU."
+      },
+      {
+        "k": "trip",
+        "route": "7",
+        "to": "St Laurent Station",
+        "no": 1,
+        "stops": [
+          [
+            "06:12",
+            "Rideau C. E B"
+          ],
+          [
+            "06:15",
+            "Rideau / King Edward"
+          ],
+          [
+            "06:19",
+            "St-Patrick Brdg"
+          ],
+          [
+            "06:29",
+            "Montreal/St.L"
+          ],
+          [
+            "06:38",
+            "St Laurent Station C"
+          ]
+        ]
+      },
+      {
+        "k": "trip",
+        "route": "7",
+        "to": "Carleton University",
+        "no": 2,
+        "stops": [
+          [
+            "06:46",
+            "St Laurent Station D"
+          ],
+          [
+            "06:53",
+            "Montreal/St.L"
+          ],
+          [
+            "07:02",
+            "Beechwood / Crichton"
+          ],
+          [
+            "07:05",
+            "Rideau / Augusta"
+          ],
+          [
+            "07:10",
+            "Rideau C. W A"
+          ],
+          [
+            "07:12",
+            "Parliament Station B"
+          ],
+          [
+            "07:17",
+            "Gladstone / Bank"
+          ],
+          [
+            "07:21",
+            "Lansdowne"
+          ],
+          [
+            "07:23",
+            "Bank / Sunnyside"
+          ],
+          [
+            "07:29",
+            "Carleton University A"
+          ]
+        ]
+      },
+      {
+        "k": "trip",
+        "route": "7",
+        "to": "St Laurent Station",
+        "no": 3,
+        "stops": [
+          [
+            "07:48",
+            "Carleton University A"
+          ],
+          [
+            "07:53",
+            "Bank / Grove"
+          ],
+          [
+            "07:55",
+            "Lansdowne"
+          ],
+          [
+            "07:59",
+            "Gladstone / Bank"
+          ],
+          [
+            "08:04",
+            "Parliament Station A"
+          ],
+          [
+            "08:07",
+            "Rideau C. E B"
+          ],
+          [
+            "08:10",
+            "Rideau / King Edward"
+          ],
+          [
+            "08:14",
+            "St-Patrick Brdg"
+          ],
+          [
+            "08:25",
+            "Montreal/St.L"
+          ],
+          [
+            "08:34",
+            "St Laurent Station C"
+          ]
+        ]
+      },
+      {
+        "k": "trip",
+        "route": "7",
+        "to": "Carleton University",
+        "no": 4,
+        "stops": [
+          [
+            "08:46",
+            "St Laurent Station D"
+          ],
+          [
+            "08:53",
+            "Montreal/St.L"
+          ],
+          [
+            "09:03",
+            "Beechwood / Crichton"
+          ],
+          [
+            "09:07",
+            "Rideau / Augusta"
+          ],
+          [
+            "09:13",
+            "Rideau C. W A"
+          ],
+          [
+            "09:15",
+            "Parliament Station B"
+          ],
+          [
+            "09:21",
+            "Gladstone / Bank"
+          ],
+          [
+            "09:26",
+            "Lansdowne"
+          ],
+          [
+            "09:28",
+            "Bank / Sunnyside"
+          ],
+          [
+            "09:35",
+            "Carleton University A"
+          ]
+        ]
+      },
+      {
+        "k": "relief",
+        "time": "09:35",
+        "at": "Carleton University A"
+      },
+      {
+        "k": "dir",
+        "t": "(CONTINUE DROPPING OFF PASSENGERS WHILE TRAVELLING ON DEADHEAD TO SUNNYSIDE) CONTINUE CAMPUS, (L) UNIVERSITY RD., SUNNYSIDE, (R) BRONSON, FOLLOW RAMP TO RIVERSIDE EAST, (R) RIVERSIDE, QUEENSWAY EAST, HIGHWAY 174, EXIT BLAIR, (L) BLAIR, (L) INNES, BLACKBURN BYPASS, (R) NAVAN, (R) PAGE, (R) RENAUD TO SCHEDULE."
+      },
+      {
+        "k": "trip",
+        "route": "34",
+        "to": "Blair Station",
+        "no": 5,
+        "stops": [
+          [
+            "10:50",
+            "Renaud/Saddleridge"
+          ],
+          [
+            "10:56",
+            "Chapel Hill / P&R B"
+          ],
+          [
+            "11:01",
+            "Orleans/Innes"
+          ],
+          [
+            "11:06",
+            "Orleans/Jeanne D'Arc"
+          ],
+          [
+            "11:11",
+            "Jeanne D'Arc / Hwy 174 2A"
+          ],
+          [
+            "11:23",
+            "Blair Station C"
+          ]
+        ]
+      },
+      {
+        "k": "trip",
+        "route": "35",
+        "to": "Sweet Valley / Tenth Line",
+        "no": 6,
+        "stops": [
+          [
+            "11:40",
+            "Blair Station D"
+          ],
+          [
+            "11:49",
+            "Jeanne D'Arc / Hwy 174 1B"
+          ],
+          [
+            "11:53",
+            "Place d'Orleans Station B"
+          ],
+          [
+            "11:59",
+            "Tenth Line/Charlemagne"
+          ],
+          [
+            "12:02",
+            "Charlemagne / Bottriel"
+          ],
+          [
+            "12:17",
+            "Harvest Valley / Lakeridge"
+          ],
+          [
+            "12:21",
+            "Sweet Valley / Tenth Line"
+          ]
+        ]
+      },
+      {
+        "k": "dir",
+        "t": "DO NOT LAYUP AT SWEET VALLEY DRIVE. TURN (L) TENTH LINE, CONTINUE FOR 350 METERS TO NEW PAVED LAY-UP LOCATION.PLEASE WAIT ACCESS TIME ON TENTH LINE. ALLOW 1 MINUTE TO START OF NEXT TRIP. CONTINUE TENTH LINE, (L) SWEETVALLEY TO SCHEDULE."
+      },
+      {
+        "k": "trip",
+        "route": "35",
+        "to": "Blair Station",
+        "no": 7,
+        "stops": [
+          [
+            "12:23",
+            "Sweet Valley / Tenth Line"
+          ],
+          [
+            "12:28",
+            "Harvest Valley / Lakeridge"
+          ],
+          [
+            "12:39",
+            "Charlemagne / Bottriel"
+          ],
+          [
+            "12:42",
+            "Tenth Line/Charlemagne"
+          ],
+          [
+            "12:50",
+            "Place d'Orleans Station E"
+          ],
+          [
+            "12:52",
+            "Orleans Park & Ride F"
+          ],
+          [
+            "12:55",
+            "Jeanne D'Arc / Hwy 174 2A"
+          ],
+          [
+            "13:07",
+            "Blair Station C"
+          ]
+        ]
+      },
+      {
+        "k": "trip",
+        "route": "30",
+        "to": "Millennium Prk",
+        "no": 8,
+        "stops": [
+          [
+            "13:15",
+            "Blair Station D"
+          ],
+          [
+            "13:23",
+            "Jeanne D'Arc / Hwy 174 1A"
+          ],
+          [
+            "13:31",
+            "Jeanne D'Arc / Innes"
+          ],
+          [
+            "13:38",
+            "Brian Coburn/Lakeridge EB"
+          ],
+          [
+            "13:47",
+            "Millennium Prk A"
+          ]
+        ]
+      },
+      {
+        "k": "trip",
+        "route": "30",
+        "to": "Blair Station",
+        "no": 9,
+        "stops": [
+          [
+            "13:51",
+            "Millennium Prk B"
+          ],
+          [
+            "13:58",
+            "Brian Coburn / Lakeridge"
+          ],
+          [
+            "14:04",
+            "Jeanne D'Arc / Innes"
+          ],
+          [
+            "14:12",
+            "Jeanne D'Arc / Hwy 174 2A"
+          ],
+          [
+            "14:22",
+            "Blair Station C"
+          ]
+        ]
+      },
+      {
+        "k": "relief",
+        "time": "14:22",
+        "at": "Blair Station C"
+      },
+      {
+        "k": "dir",
+        "t": "(R) ROADWAY TO BLAIR, (R) BLAIR, (R) RAMP TO HWY 174 WEST, EXIT ST.LAURENT, (L) ST.LAURENT, (R) RAMP TO UPPER LEVEL OF ST.LAURENT STATION."
+      },
+      {
+        "k": "trip",
+        "route": "24",
+        "to": "Blackburn Arena",
+        "no": 10,
+        "stops": [
+          [
+            "14:41",
+            "St Laurent Station A"
+          ],
+          [
+            "14:53",
+            "Blair Station B"
+          ],
+          [
+            "15:01",
+            "Ogilvie/Mtrl"
+          ],
+          [
+            "15:14",
+            "Montreal/Hwy"
+          ],
+          [
+            "15:22",
+            "Blackburn Arena"
+          ]
+        ]
+      },
+      {
+        "k": "trip",
+        "route": "24",
+        "to": "St Laurent Station",
+        "no": 11,
+        "stops": [
+          [
+            "15:24",
+            "Blackburn Arena"
+          ],
+          [
+            "15:34",
+            "Montreal/Hwy"
+          ],
+          [
+            "15:44",
+            "Laverendrye/Ogilvie"
+          ],
+          [
+            "15:50",
+            "Gloucster HS"
+          ],
+          [
+            "15:53",
+            "Blair Station A"
+          ],
+          [
+            "16:08",
+            "St Laurent Station C"
+          ]
+        ]
+      },
+      {
+        "k": "trip",
+        "route": "20",
+        "to": "Rideau C. W",
+        "no": 12,
+        "stops": [
+          [
+            "16:18",
+            "St Laurent Station D"
+          ],
+          [
+            "16:31",
+            "Montfort Hospital"
+          ],
+          [
+            "16:33",
+            "Brittany"
+          ],
+          [
+            "16:38",
+            "Alfred / Mtl"
+          ],
+          [
+            "16:43",
+            "White Fathers"
+          ],
+          [
+            "16:49",
+            "Beechwood / Crichton"
+          ],
+          [
+            "17:02",
+            "Rideau C. W A"
+          ]
+        ]
+      },
+      {
+        "k": "dir",
+        "t": "RIDEAU, (L) ELGIN, (LAYUP IS AT SPARKS/ELGIN IF REQUIRED), (L) PLAZA, (R) RIDEAU TO RIDEAU CENTRE EAST (NO LAY UP ON RIDEAU)."
+      },
+      {
+        "k": "trip",
+        "route": "20",
+        "to": "St Laurent Station",
+        "no": 13,
+        "stops": [
+          [
+            "17:10",
+            "Rideau C. E B"
+          ],
+          [
+            "17:18",
+            "St-Patrick Brdg"
+          ],
+          [
+            "17:24",
+            "White Fathers"
+          ],
+          [
+            "17:33",
+            "Brittany"
+          ],
+          [
+            "17:37",
+            "Montfort Hospital"
+          ],
+          [
+            "17:52",
+            "St Laurent Station C"
+          ]
+        ]
+      },
+      {
+        "k": "trip",
+        "route": "41",
+        "to": "Billings Bridge Station",
+        "no": 14,
+        "stops": [
+          [
+            "18:10",
+            "St Laurent Station A"
+          ],
+          [
+            "18:14",
+            "St.Laurent/Belfast"
+          ],
+          [
+            "18:19",
+            "Elmvale A"
+          ],
+          [
+            "18:30",
+            "Walkley / Ryder"
+          ],
+          [
+            "18:35",
+            "Heron / Baycrest"
+          ],
+          [
+            "18:43",
+            "Billings Bridge Station 3B"
+          ]
+        ]
+      },
+      {
+        "k": "note",
+        "t": "Conduct Post Trip Checks at the End of Each Trip and at the End of the Line"
+      },
+      {
+        "k": "dir",
+        "t": "CONTINUE ROADWAY, (L) ROADWAY TO TRANSITWAY, (L) TRANSITWAY, (R) TRANSITWAY EAST, (R) 1ST ROADWAY, (L) TERMINAL, (L) TRAINYARDS, (R) BELFAST, (R) ROADWAY AT LIGHTS, THEN (L) ROADWAY TO INDUSTRIAL DEPOT."
+      },
+      {
+        "k": "stop",
+        "time": "19:02",
+        "at": "Industrial Garage"
+      }
+    ],
+    "tg": "4",
+    "source": "JANPSA27 run guide (Saturday)"
+  }
+]

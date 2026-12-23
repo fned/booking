@@ -1,0 +1,304 @@
+[
+  {
+    "id": "019004",
+    "run": "19-04",
+    "day": "Sunday",
+    "effective": "December 20, 2026",
+    "type": "ELNI",
+    "routes": [
+      "19",
+      "53",
+      "111",
+      "112"
+    ],
+    "items": [
+      {
+        "k": "note",
+        "t": "Conduct Post Trip Checks at the End of Each Trip and at the End of the Line"
+      },
+      {
+        "k": "stop",
+        "time": "06:51",
+        "at": "St L South Garage",
+        "tag": "Sign-on"
+      },
+      {
+        "k": "stop",
+        "time": "07:01",
+        "at": "St L South Garage"
+      },
+      {
+        "k": "dir",
+        "t": "(L) BELFAST, (L) ST.LAURENT, QUEENSWAY WEST, EXIT WOODROFFE SOUTH, (R) 2ND ENTRANCE INTO BASELINE STATION."
+      },
+      {
+        "k": "trip",
+        "route": "53",
+        "to": "Tunney's Station",
+        "no": 1,
+        "stops": [
+          [
+            "07:26",
+            "Baseline Station 1C"
+          ],
+          [
+            "07:34",
+            "Merivale/Woodfield"
+          ],
+          [
+            "07:41",
+            "Baseline / Clyde"
+          ],
+          [
+            "07:53",
+            "Carling / Holland"
+          ],
+          [
+            "08:00",
+            "Tunney's Station E"
+          ]
+        ]
+      },
+      {
+        "k": "trip",
+        "route": "53",
+        "to": "Baseline Station",
+        "no": 2,
+        "stops": [
+          [
+            "08:10",
+            "Tunney's Station D"
+          ],
+          [
+            "08:15",
+            "Carling / Holland"
+          ],
+          [
+            "08:21",
+            "Kirkwood / Laperriere"
+          ],
+          [
+            "08:29",
+            "Baseline / Clyde"
+          ],
+          [
+            "08:37",
+            "Merivale/Woodfield"
+          ],
+          [
+            "08:41",
+            "Knoxdale"
+          ],
+          [
+            "08:45",
+            "Baseline Station 2A"
+          ]
+        ]
+      },
+      {
+        "k": "trip",
+        "route": "112",
+        "to": "Billings Bridge Station",
+        "no": 3,
+        "stops": [
+          [
+            "08:55",
+            "Baseline Station 1B"
+          ],
+          [
+            "09:02",
+            "Merivale/Viewmount"
+          ],
+          [
+            "09:07",
+            "Fisher / Viewmount"
+          ],
+          [
+            "09:12",
+            "Prince of Wales/Meadowlands"
+          ],
+          [
+            "09:18",
+            "Billings Bridge Station 4B"
+          ]
+        ]
+      },
+      {
+        "k": "trip",
+        "route": "112",
+        "to": "Baseline Station",
+        "no": 4,
+        "stops": [
+          [
+            "09:35",
+            "Billings Bridge Station 3B"
+          ],
+          [
+            "09:41",
+            "Pr. of Wales/Meadwlnds"
+          ],
+          [
+            "09:47",
+            "Fisher / Viewmount"
+          ],
+          [
+            "09:53",
+            "Merivale/Viewmount"
+          ],
+          [
+            "10:02",
+            "Baseline Station 2A"
+          ]
+        ]
+      },
+      {
+        "k": "trip",
+        "route": "111",
+        "to": "Billings Bridge Station",
+        "no": 5,
+        "stops": [
+          [
+            "10:20",
+            "Baseline Station 1B"
+          ],
+          [
+            "10:28",
+            "Meadowlands/Merivale"
+          ],
+          [
+            "10:36",
+            "Prince of Wales/Meadowlands"
+          ],
+          [
+            "10:46",
+            "Billings Bridge Station 3C"
+          ]
+        ]
+      },
+      {
+        "k": "trip",
+        "route": "111",
+        "to": "Baseline Station",
+        "no": 6,
+        "stops": [
+          [
+            "10:54",
+            "Billings Bridge Station 3B"
+          ],
+          [
+            "11:04",
+            "Pr. of Wales/Meadwlnds"
+          ],
+          [
+            "11:11",
+            "Meadowlands/Merivale"
+          ],
+          [
+            "11:20",
+            "Baseline Station 2A"
+          ]
+        ]
+      },
+      {
+        "k": "relief",
+        "time": "11:20",
+        "at": "Baseline Station 2A"
+      },
+      {
+        "k": "dir",
+        "t": "(L) WOODROFFE, QUEENSWAY EAST, EXIT KENT, (R) QUEEN."
+      },
+      {
+        "k": "trip",
+        "route": "19",
+        "to": "Hurdman Station",
+        "no": 7,
+        "stops": [
+          [
+            "12:22",
+            "Parliament Station A"
+          ],
+          [
+            "12:26",
+            "Mackenzie King Br - EB B"
+          ],
+          [
+            "12:33",
+            "Tormey / Charlotte"
+          ],
+          [
+            "12:41",
+            "Montreal / Marier"
+          ],
+          [
+            "12:51",
+            "Frances / Donald"
+          ],
+          [
+            "12:57",
+            "St Laurent Station A"
+          ],
+          [
+            "13:08",
+            "Hurdman Station B"
+          ]
+        ]
+      },
+      {
+        "k": "trip",
+        "route": "19",
+        "to": "Parliament Station",
+        "no": 8,
+        "stops": [
+          [
+            "13:28",
+            "Hurdman Station D"
+          ],
+          [
+            "13:39",
+            "St Laurent Station D"
+          ],
+          [
+            "13:45",
+            "Tech Learn Ctr Dep"
+          ],
+          [
+            "13:53",
+            "Montreal / Marier"
+          ],
+          [
+            "13:58",
+            "Beechwood / Crichton"
+          ],
+          [
+            "14:02",
+            "Rideau / Charlotte"
+          ],
+          [
+            "14:10",
+            "Mackenzie King Br - WB A"
+          ],
+          [
+            "14:15",
+            "Parliament Station B"
+          ]
+        ]
+      },
+      {
+        "k": "note",
+        "t": "Conduct Post Trip Checks at the End of Each Trip and at the End of the Line"
+      },
+      {
+        "k": "dir",
+        "t": "QUEEN, (L) BANK, (L) SLATER, (R) O'CONNOR, (L) ISABELLA, FOLLOW RAMP TO QUEENSWAY EAST, EXIT ST.LAURENT SOUTH, (R) BELFAST."
+      },
+      {
+        "k": "stop",
+        "time": "14:36",
+        "at": "St L South Garage"
+      }
+    ],
+    "tg": "3",
+    "source": "JANPSU27 run guide (Sunday)"
+  }
+]

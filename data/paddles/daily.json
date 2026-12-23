@@ -1,0 +1,1445 @@
+[
+  {
+    "id": "025004",
+    "run": "25-04",
+    "day": "Weekday",
+    "effective": "January 04, 2027",
+    "type": "NI",
+    "routes": [
+      "19",
+      "24",
+      "25",
+      "35"
+    ],
+    "items": [
+      {
+        "k": "note",
+        "t": "Conduct Post Trip Checks at the End of Each Trip and at the End of the Line"
+      },
+      {
+        "k": "stop",
+        "time": "05:05",
+        "at": "Industrial Garage",
+        "tag": "Sign-on"
+      },
+      {
+        "k": "stop",
+        "time": "05:15",
+        "at": "Industrial Garage"
+      },
+      {
+        "k": "dir",
+        "t": "(L) INDUSTRIAL, (R) ST. LAURENT, (L) INNES, BLACKBURN BYPASS, INNES, (R) TENTH LINE, (R) SWEETVALLEY TO TENTH LINE."
+      },
+      {
+        "k": "trip",
+        "route": "35",
+        "to": "Blair Station",
+        "no": 1,
+        "stops": [
+          [
+            "05:38",
+            "Sweet Valley / Tenth Line"
+          ],
+          [
+            "05:40",
+            "Harvest Valley / Lakeridge"
+          ],
+          [
+            "05:51",
+            "Charlemagne / Bottriel"
+          ],
+          [
+            "05:54",
+            "Tenth Line/Charlemagne"
+          ],
+          [
+            "06:01",
+            "Place d'Orleans Station E"
+          ],
+          [
+            "06:03",
+            "Orleans Park & Ride F"
+          ],
+          [
+            "06:06",
+            "Jeanne D'Arc / Hwy 174 2A"
+          ],
+          [
+            "06:14",
+            "Blair Station C"
+          ]
+        ],
+        "notes": [
+          "NOTE: No layup on Sweetvalley."
+        ]
+      },
+      {
+        "k": "dir",
+        "t": "CONTINUE ROADWAY, (R) ROADWAY TO BLAIR, (R) BLAIR, (L) RAMP HIGHWAY 174 EAST, EXIT MONTREAL RD,(L) MONTREAL TO SCHDULE."
+      },
+      {
+        "k": "trip",
+        "route": "24",
+        "to": "St Laurent Station",
+        "no": 2,
+        "stops": [
+          [
+            "06:29",
+            "Montreal/Hwy"
+          ],
+          [
+            "06:31",
+            "Shefford/Loyola"
+          ],
+          [
+            "06:41",
+            "Ogilvie/Lassiter"
+          ],
+          [
+            "06:48",
+            "Gloucster HS"
+          ],
+          [
+            "06:53",
+            "Blair Station A"
+          ],
+          [
+            "07:03",
+            "St Laurent Station C"
+          ]
+        ],
+        "notes": [
+          "NOTE:Please adhere to posted speed limit of 50 km/h on Ogilvie between Montreal and Quincy."
+        ]
+      },
+      {
+        "k": "trip",
+        "route": "24",
+        "to": "Montreal/Hwy",
+        "no": 3,
+        "stops": [
+          [
+            "07:08",
+            "St Laurent Station A"
+          ],
+          [
+            "07:19",
+            "Blair Station B"
+          ]
+        ],
+        "notes": [
+          "NOTE:Please adhere to posted speed limit of 50 km/h on Ogilvie between Montreal and Quincy."
+        ]
+      },
+      {
+        "k": "relief",
+        "time": "07:19",
+        "at": "Blair Station B"
+      },
+      {
+        "k": "trip",
+        "route": "24",
+        "to": "Montreal/Hwy",
+        "no": 3,
+        "stops": [
+          [
+            "07:30",
+            "Ogilvie/Mtrl"
+          ],
+          [
+            "07:42",
+            "Shefford/Loyola"
+          ],
+          [
+            "07:44",
+            "Montreal/Hwy"
+          ]
+        ],
+        "cont": true
+      },
+      {
+        "k": "trip",
+        "route": "24",
+        "to": "Blair Station",
+        "no": 4,
+        "stops": [
+          [
+            "07:45",
+            "Montreal/Hwy"
+          ],
+          [
+            "07:47",
+            "Shefford/Loyola"
+          ],
+          [
+            "07:57",
+            "Ogilvie/Lassiter"
+          ],
+          [
+            "08:04",
+            "Gloucster HS"
+          ],
+          [
+            "08:09",
+            "Blair Station A"
+          ]
+        ],
+        "notes": [
+          "NOTE:Please adhere to posted speed limit of 50 km/h on Ogilvie between Montreal and Quincy."
+        ]
+      },
+      {
+        "k": "trip",
+        "route": "35",
+        "to": "Sweet Valley / Tenth Line",
+        "no": 5,
+        "stops": [
+          [
+            "08:13",
+            "Blair Station D"
+          ],
+          [
+            "08:25",
+            "Jeanne D'Arc / Hwy 174 1B"
+          ],
+          [
+            "08:28",
+            "Place d'Orleans Station B"
+          ],
+          [
+            "08:36",
+            "Tenth Line/Charlemagne"
+          ],
+          [
+            "08:43",
+            "Charlemagne / Bottriel"
+          ],
+          [
+            "08:54",
+            "Harvest Valley / Lakeridge"
+          ],
+          [
+            "08:56",
+            "Sweet Valley / Tenth Line"
+          ]
+        ]
+      },
+      {
+        "k": "dir",
+        "t": "TENTH LINE NORTH, (R) BRIAN COBURN, (L) TRIM, (R) MILLENIUM TO TIMEPOINT."
+      },
+      {
+        "k": "trip",
+        "route": "25",
+        "to": "Wanaki/Mikinak",
+        "no": 6,
+        "stops": [
+          [
+            "09:10",
+            "Millennium Prk B"
+          ],
+          [
+            "09:12",
+            "Innes / Trim"
+          ],
+          [
+            "09:22",
+            "Innes / Jeanne D'Arc"
+          ],
+          [
+            "09:30",
+            "Innes / Eastpark"
+          ],
+          [
+            "09:43",
+            "Blair Station A"
+          ],
+          [
+            "09:51",
+            "La Cité C."
+          ],
+          [
+            "10:05",
+            "Wanaki/Mikinak"
+          ]
+        ]
+      },
+      {
+        "k": "trip",
+        "route": "25",
+        "to": "Millennium Prk",
+        "no": 7,
+        "stops": [
+          [
+            "10:09",
+            "Wanaki/Mikinak"
+          ],
+          [
+            "10:14",
+            "La Cité C."
+          ],
+          [
+            "10:22",
+            "Blair Station D"
+          ]
+        ]
+      },
+      {
+        "k": "relief",
+        "time": "10:22",
+        "at": "Blair Station D"
+      },
+      {
+        "k": "trip",
+        "route": "25",
+        "to": "Millennium Prk",
+        "no": 7,
+        "stops": [
+          [
+            "10:33",
+            "Innes / Eastpark"
+          ],
+          [
+            "10:42",
+            "Innes / Jeanne D'Arc"
+          ],
+          [
+            "10:52",
+            "Innes / Trim"
+          ],
+          [
+            "10:59",
+            "Millennium Prk A"
+          ]
+        ],
+        "cont": true
+      },
+      {
+        "k": "trip",
+        "route": "25",
+        "to": "Wanaki/Mikinak",
+        "no": 8,
+        "stops": [
+          [
+            "11:10",
+            "Millennium Prk B"
+          ],
+          [
+            "11:12",
+            "Innes / Trim"
+          ],
+          [
+            "11:22",
+            "Innes / Jeanne D'Arc"
+          ],
+          [
+            "11:30",
+            "Innes / Eastpark"
+          ],
+          [
+            "11:43",
+            "Blair Station A"
+          ],
+          [
+            "11:51",
+            "La Cité C."
+          ],
+          [
+            "12:05",
+            "Wanaki/Mikinak"
+          ]
+        ]
+      },
+      {
+        "k": "trip",
+        "route": "25",
+        "to": "Millennium Prk",
+        "no": 9,
+        "stops": [
+          [
+            "12:09",
+            "Wanaki/Mikinak"
+          ],
+          [
+            "12:14",
+            "La Cité C."
+          ],
+          [
+            "12:22",
+            "Blair Station D"
+          ],
+          [
+            "12:35",
+            "Innes / Eastpark"
+          ],
+          [
+            "12:44",
+            "Innes / Jeanne D'Arc"
+          ],
+          [
+            "12:55",
+            "Innes / Trim"
+          ],
+          [
+            "13:03",
+            "Millennium Prk A"
+          ]
+        ]
+      },
+      {
+        "k": "trip",
+        "route": "25",
+        "to": "Wanaki/Mikinak",
+        "no": 10,
+        "stops": [
+          [
+            "13:25",
+            "Millennium Prk B"
+          ],
+          [
+            "13:27",
+            "Innes / Trim"
+          ],
+          [
+            "13:38",
+            "Innes / Jeanne D'Arc"
+          ],
+          [
+            "13:46",
+            "Innes / Eastpark"
+          ],
+          [
+            "13:59",
+            "Blair Station A"
+          ]
+        ]
+      },
+      {
+        "k": "relief",
+        "time": "13:59",
+        "at": "Blair Station A"
+      },
+      {
+        "k": "trip",
+        "route": "25",
+        "to": "Wanaki/Mikinak",
+        "no": 10,
+        "stops": [
+          [
+            "14:07",
+            "La Cité C."
+          ],
+          [
+            "14:21",
+            "Wanaki/Mikinak"
+          ]
+        ],
+        "cont": true
+      },
+      {
+        "k": "trip",
+        "route": "25",
+        "to": "Millennium Prk",
+        "no": 11,
+        "stops": [
+          [
+            "14:25",
+            "Wanaki/Mikinak"
+          ],
+          [
+            "14:30",
+            "La Cité C."
+          ],
+          [
+            "14:38",
+            "Blair Station D"
+          ],
+          [
+            "14:51",
+            "Innes / Eastpark"
+          ],
+          [
+            "15:01",
+            "Innes / Jeanne D'Arc"
+          ],
+          [
+            "15:13",
+            "Innes / Trim"
+          ],
+          [
+            "15:21",
+            "Millennium Prk A"
+          ]
+        ],
+        "notes": [
+          "NOTE: Lay-up before trip in the bay on Wanaki northbound, just south of Mikinak."
+        ]
+      },
+      {
+        "k": "trip",
+        "route": "25",
+        "to": "Wanaki/Mikinak",
+        "no": 12,
+        "stops": [
+          [
+            "15:26",
+            "Millennium Prk B"
+          ],
+          [
+            "15:29",
+            "Innes / Trim"
+          ],
+          [
+            "15:41",
+            "Innes / Jeanne D'Arc"
+          ],
+          [
+            "15:49",
+            "Innes / Eastpark"
+          ],
+          [
+            "16:03",
+            "Blair Station A"
+          ]
+        ]
+      },
+      {
+        "k": "relief",
+        "time": "16:03",
+        "at": "Blair Station A"
+      },
+      {
+        "k": "trip",
+        "route": "25",
+        "to": "Wanaki/Mikinak",
+        "no": 12,
+        "stops": [
+          [
+            "16:11",
+            "La Cité C."
+          ],
+          [
+            "16:26",
+            "Wanaki/Mikinak"
+          ]
+        ],
+        "cont": true
+      },
+      {
+        "k": "trip",
+        "route": "25",
+        "to": "Millennium Prk",
+        "no": 13,
+        "stops": [
+          [
+            "16:30",
+            "Wanaki/Mikinak"
+          ],
+          [
+            "16:35",
+            "La Cité C."
+          ],
+          [
+            "16:43",
+            "Blair Station D"
+          ],
+          [
+            "16:58",
+            "Innes / Eastpark"
+          ],
+          [
+            "17:09",
+            "Innes / Jeanne D'Arc"
+          ],
+          [
+            "17:20",
+            "Innes / Trim"
+          ],
+          [
+            "17:31",
+            "Millennium Prk A"
+          ]
+        ],
+        "notes": [
+          "NOTE: Lay-up before trip in the bay on Wanaki northbound, just south of Mikinak."
+        ]
+      },
+      {
+        "k": "trip",
+        "route": "25",
+        "to": "Wanaki/Mikinak",
+        "no": 14,
+        "stops": [
+          [
+            "17:40",
+            "Millennium Prk B"
+          ],
+          [
+            "17:42",
+            "Innes / Trim"
+          ],
+          [
+            "17:53",
+            "Innes / Jeanne D'Arc"
+          ],
+          [
+            "18:01",
+            "Innes / Eastpark"
+          ],
+          [
+            "18:13",
+            "Blair Station A"
+          ],
+          [
+            "18:21",
+            "La Cité C."
+          ],
+          [
+            "18:36",
+            "Wanaki/Mikinak"
+          ]
+        ]
+      },
+      {
+        "k": "trip",
+        "route": "25",
+        "to": "Millennium Prk",
+        "no": 15,
+        "stops": [
+          [
+            "18:40",
+            "Wanaki/Mikinak"
+          ],
+          [
+            "18:45",
+            "La Cité C."
+          ],
+          [
+            "18:52",
+            "Blair Station D"
+          ],
+          [
+            "19:05",
+            "Innes / Eastpark"
+          ],
+          [
+            "19:15",
+            "Innes / Jeanne D'Arc"
+          ],
+          [
+            "19:25",
+            "Innes / Trim"
+          ],
+          [
+            "19:33",
+            "Millennium Prk A"
+          ]
+        ],
+        "notes": [
+          "NOTE: Lay-up before trip in the bay on Wanaki northbound, just south of Mikinak."
+        ]
+      },
+      {
+        "k": "trip",
+        "route": "25",
+        "to": "Wanaki/Mikinak",
+        "no": 16,
+        "stops": [
+          [
+            "19:40",
+            "Millennium Prk B"
+          ],
+          [
+            "19:42",
+            "Innes / Trim"
+          ],
+          [
+            "19:51",
+            "Innes / Jeanne D'Arc"
+          ],
+          [
+            "19:59",
+            "Innes / Eastpark"
+          ],
+          [
+            "20:11",
+            "Blair Station A"
+          ],
+          [
+            "20:19",
+            "La Cité C."
+          ],
+          [
+            "20:31",
+            "Wanaki/Mikinak"
+          ]
+        ]
+      },
+      {
+        "k": "trip",
+        "route": "25",
+        "to": "Millennium Prk",
+        "no": 17,
+        "stops": [
+          [
+            "20:36",
+            "Wanaki/Mikinak"
+          ],
+          [
+            "20:41",
+            "La Cité C."
+          ],
+          [
+            "20:48",
+            "Blair Station D"
+          ]
+        ],
+        "notes": [
+          "NOTE: Lay-up before trip in the bay on Wanaki northbound, just south of Mikinak."
+        ]
+      },
+      {
+        "k": "relief",
+        "time": "20:48",
+        "at": "Blair Station D"
+      },
+      {
+        "k": "trip",
+        "route": "25",
+        "to": "Millennium Prk",
+        "no": 17,
+        "stops": [
+          [
+            "21:00",
+            "Innes / Eastpark"
+          ],
+          [
+            "21:08",
+            "Innes / Jeanne D'Arc"
+          ],
+          [
+            "21:17",
+            "Innes / Trim"
+          ],
+          [
+            "21:25",
+            "Millennium Prk A"
+          ]
+        ],
+        "cont": true
+      },
+      {
+        "k": "trip",
+        "route": "25",
+        "to": "Wanaki/Mikinak",
+        "no": 18,
+        "stops": [
+          [
+            "21:40",
+            "Millennium Prk B"
+          ],
+          [
+            "21:42",
+            "Innes / Trim"
+          ],
+          [
+            "21:50",
+            "Innes / Jeanne D'Arc"
+          ],
+          [
+            "21:58",
+            "Innes / Eastpark"
+          ],
+          [
+            "22:08",
+            "Blair Station A"
+          ],
+          [
+            "22:15",
+            "La Cité C."
+          ],
+          [
+            "22:28",
+            "Wanaki/Mikinak"
+          ]
+        ]
+      },
+      {
+        "k": "trip",
+        "route": "25",
+        "to": "Millennium Prk",
+        "no": 19,
+        "stops": [
+          [
+            "22:34",
+            "Wanaki/Mikinak"
+          ],
+          [
+            "22:38",
+            "La Cité C."
+          ],
+          [
+            "22:44",
+            "Blair Station D"
+          ],
+          [
+            "22:56",
+            "Innes / Eastpark"
+          ],
+          [
+            "23:03",
+            "Innes / Jeanne D'Arc"
+          ],
+          [
+            "23:11",
+            "Innes / Trim"
+          ],
+          [
+            "23:17",
+            "Millennium Prk A"
+          ]
+        ],
+        "notes": [
+          "NOTE: Lay-up before trip in the bay on Wanaki northbound, just south of Mikinak."
+        ]
+      },
+      {
+        "k": "dir",
+        "t": "MILLENNIUM, (R) TRIM, (L) HIGHWAY 174, FOLLOW ST. LAURENT EXIT, LEMIEUX, (L) ST.LAURENT, (R) BUSES ONLY ROADWAY TO ST. LAURENT STATION."
+      },
+      {
+        "k": "trip",
+        "route": "19",
+        "to": "Parliament Station",
+        "no": 20,
+        "stops": [
+          [
+            "23:44",
+            "St Laurent Station D"
+          ],
+          [
+            "23:50",
+            "Tech Learn Ctr Dep"
+          ],
+          [
+            "23:56",
+            "Montreal / Marier"
+          ],
+          [
+            "00:00",
+            "Beechwood / Crichton"
+          ],
+          [
+            "00:08",
+            "Rideau / Charlotte"
+          ],
+          [
+            "00:16",
+            "Mackenzie King Br - WB A"
+          ],
+          [
+            "00:21",
+            "Parliament Station B"
+          ]
+        ]
+      },
+      {
+        "k": "dir",
+        "t": "CONTINUE QUEEN, (L) BANK, (R) ALBERT, (R) KENT TO LAYUP (R) QUEEN TO SCHEDULE."
+      },
+      {
+        "k": "trip",
+        "route": "19",
+        "to": "St Laurent Station",
+        "no": 21,
+        "stops": [
+          [
+            "00:30",
+            "Parliament Station A"
+          ],
+          [
+            "00:34",
+            "Mackenzie King Br - EB B"
+          ],
+          [
+            "00:39",
+            "Tormey / Charlotte"
+          ],
+          [
+            "00:47",
+            "Montreal / Marier"
+          ],
+          [
+            "00:53",
+            "Frances / Donald"
+          ],
+          [
+            "00:59",
+            "St Laurent Station A"
+          ]
+        ]
+      },
+      {
+        "k": "note",
+        "t": "Conduct Post Trip Checks at the End of Each Trip and at the End of the Line"
+      },
+      {
+        "k": "dir",
+        "t": "CONTINUE ROADWAY TO LOWER LEVEL, (L) RAMP TO ST.LAURENT, (L) ST.LAURENT, (R) INDUSTRIAL TO DEPOT."
+      },
+      {
+        "k": "stop",
+        "time": "01:13",
+        "at": "Industrial Garage"
+      }
+    ],
+    "tg": "0",
+    "source": "JANPDA27 run guide (Weekday)"
+  },
+  {
+    "id": "010005",
+    "run": "10-05",
+    "day": "Weekday",
+    "effective": "January 04, 2027",
+    "type": "60",
+    "routes": [
+      "10",
+      "17",
+      "56",
+      "691"
+    ],
+    "items": [
+      {
+        "k": "note",
+        "t": "Conduct Post Trip Checks at the End of Each Trip and at the End of the Line"
+      },
+      {
+        "k": "stop",
+        "time": "05:34",
+        "at": "Industrial Garage",
+        "tag": "Sign-on"
+      },
+      {
+        "k": "stop",
+        "time": "05:44",
+        "at": "Industrial Garage"
+      },
+      {
+        "k": "dir",
+        "t": "(L) INDUSTRIAL, INNES, (L) BLAIR , (L) MONTREAL RD, (R) WANAKI, CONTINUE WANAKI TO SCHEDULE."
+      },
+      {
+        "k": "trip",
+        "route": "17",
+        "to": "Parliament Station",
+        "no": 1,
+        "stops": [
+          [
+            "06:00",
+            "Wanaki/Mikinak"
+          ],
+          [
+            "06:07",
+            "Brittany"
+          ],
+          [
+            "06:10",
+            "Montreal/St.L"
+          ],
+          [
+            "06:20",
+            "Rideau / Charlotte"
+          ],
+          [
+            "06:27",
+            "Rideau C. W A"
+          ],
+          [
+            "06:30",
+            "Parliament Station B"
+          ]
+        ],
+        "notes": [
+          "NOTE: Lay-up before trip in the bay on Wanaki northbound, just south of Mikinak."
+        ]
+      },
+      {
+        "k": "dir",
+        "t": "CONTINUE QUEEN, (L) BANK, (R) ALBERT, (R) KENT TO LAYUP FROM KENT NB, (L) QUEEN, (L) LYON TO ROUTE."
+      },
+      {
+        "k": "trip",
+        "route": "10",
+        "to": "Hurdman Station",
+        "no": 2,
+        "stops": [
+          [
+            "06:43",
+            "Lyon Station A"
+          ],
+          [
+            "06:47",
+            "Bronson / Somerset"
+          ],
+          [
+            "06:56",
+            "Bronson / Sunnyside"
+          ],
+          [
+            "07:01",
+            "Carleton University A"
+          ],
+          [
+            "07:07",
+            "Billings Bridge Station 2A"
+          ],
+          [
+            "07:15",
+            "Hurdman Station B"
+          ]
+        ],
+        "notes": [
+          "NOTE: No layup at Lyon Stn Stop A"
+        ]
+      },
+      {
+        "k": "trip",
+        "route": "10",
+        "to": "St.Paul University",
+        "no": 3,
+        "stops": [
+          [
+            "07:25",
+            "Hurdman Station C"
+          ],
+          [
+            "07:30",
+            "Billings Bridge Station 1A"
+          ],
+          [
+            "07:37",
+            "Carleton University B"
+          ],
+          [
+            "07:39",
+            "Bronson / Sunnyside"
+          ],
+          [
+            "07:49",
+            "Slater/Bay"
+          ],
+          [
+            "07:53",
+            "Lyon Station B"
+          ],
+          [
+            "07:56",
+            "Parliament Station A"
+          ],
+          [
+            "08:02",
+            "Mackenzie King Br - EB B"
+          ],
+          [
+            "08:10",
+            "Mann/Chapel"
+          ],
+          [
+            "08:26",
+            "St.Paul University"
+          ]
+        ]
+      },
+      {
+        "k": "trip",
+        "route": "10",
+        "to": "Hurdman Station",
+        "no": 4,
+        "stops": [
+          [
+            "08:31",
+            "St.Paul University"
+          ],
+          [
+            "08:36",
+            "Lees Station B"
+          ],
+          [
+            "08:53",
+            "Mackenzie King Br - WB A"
+          ],
+          [
+            "08:57",
+            "Parliament Station B"
+          ],
+          [
+            "09:02",
+            "Lyon Station A"
+          ],
+          [
+            "09:06",
+            "Bronson / Somerset"
+          ],
+          [
+            "09:17",
+            "Bronson / Sunnyside"
+          ],
+          [
+            "09:25",
+            "Carleton University A"
+          ],
+          [
+            "09:31",
+            "Billings Bridge Station 2A"
+          ],
+          [
+            "09:40",
+            "Hurdman Station B"
+          ]
+        ]
+      },
+      {
+        "k": "relief",
+        "time": "09:40",
+        "at": "Hurdman Station B"
+      },
+      {
+        "k": "trip",
+        "route": "10",
+        "to": "St.Paul University",
+        "no": 5,
+        "stops": [
+          [
+            "09:55",
+            "Hurdman Station C"
+          ],
+          [
+            "10:00",
+            "Billings Bridge Station 1A"
+          ],
+          [
+            "10:07",
+            "Carleton University B"
+          ],
+          [
+            "10:09",
+            "Bronson / Sunnyside"
+          ],
+          [
+            "10:19",
+            "Slater/Bay"
+          ],
+          [
+            "10:23",
+            "Lyon Station B"
+          ],
+          [
+            "10:26",
+            "Parliament Station A"
+          ],
+          [
+            "10:30",
+            "Mackenzie King Br - EB B"
+          ],
+          [
+            "10:38",
+            "Mann/Chapel"
+          ],
+          [
+            "10:53",
+            "St.Paul University"
+          ]
+        ]
+      },
+      {
+        "k": "trip",
+        "route": "10",
+        "to": "Hurdman Station",
+        "no": 6,
+        "stops": [
+          [
+            "11:01",
+            "St.Paul University"
+          ],
+          [
+            "11:06",
+            "Lees Station B"
+          ],
+          [
+            "11:22",
+            "Mackenzie King Br - WB A"
+          ],
+          [
+            "11:26",
+            "Parliament Station B"
+          ],
+          [
+            "11:30",
+            "Lyon Station A"
+          ],
+          [
+            "11:34",
+            "Bronson / Somerset"
+          ],
+          [
+            "11:44",
+            "Bronson / Sunnyside"
+          ],
+          [
+            "11:51",
+            "Carleton University A"
+          ],
+          [
+            "11:57",
+            "Billings Bridge Station 2A"
+          ],
+          [
+            "12:06",
+            "Hurdman Station B"
+          ]
+        ]
+      },
+      {
+        "k": "relief",
+        "time": "12:06",
+        "at": "Hurdman Station B"
+      },
+      {
+        "k": "trip",
+        "route": "10",
+        "to": "St.Paul University",
+        "no": 7,
+        "stops": [
+          [
+            "12:25",
+            "Hurdman Station C"
+          ],
+          [
+            "12:30",
+            "Billings Bridge Station 1A"
+          ],
+          [
+            "12:37",
+            "Carleton University B"
+          ],
+          [
+            "12:39",
+            "Bronson / Sunnyside"
+          ],
+          [
+            "12:50",
+            "Slater/Bay"
+          ],
+          [
+            "12:54",
+            "Lyon Station B"
+          ],
+          [
+            "12:56",
+            "Parliament Station A"
+          ],
+          [
+            "13:01",
+            "Mackenzie King Br - EB B"
+          ],
+          [
+            "13:09",
+            "Mann/Chapel"
+          ],
+          [
+            "13:24",
+            "St.Paul University"
+          ]
+        ]
+      },
+      {
+        "k": "trip",
+        "route": "10",
+        "to": "Hurdman Station",
+        "no": 8,
+        "stops": [
+          [
+            "13:31",
+            "St.Paul University"
+          ],
+          [
+            "13:36",
+            "Lees Station B"
+          ],
+          [
+            "13:52",
+            "Mackenzie King Br - WB A"
+          ],
+          [
+            "13:56",
+            "Parliament Station B"
+          ],
+          [
+            "14:01",
+            "Lyon Station A"
+          ],
+          [
+            "14:05",
+            "Bronson / Somerset"
+          ],
+          [
+            "14:15",
+            "Bronson / Sunnyside"
+          ],
+          [
+            "14:24",
+            "Carleton University A"
+          ],
+          [
+            "14:31",
+            "Billings Bridge Station 2A"
+          ],
+          [
+            "14:40",
+            "Hurdman Station B"
+          ]
+        ]
+      },
+      {
+        "k": "relief",
+        "time": "14:40",
+        "at": "Hurdman Station B"
+      },
+      {
+        "k": "dir",
+        "t": "TRANSITWAY SOUTHBOUND, (R) ROADWAY TO RIVERSIDE, (L) RIVERSIDE,(R) HERON, (L) FISHER, (R) VIEWMOUNT, (R) CHESTERTON, (R) 1ST ROADWAY TO DES LAURIERS HIGH SCHOOL LOOP ROADWAY."
+      },
+      {
+        "k": "trip",
+        "route": "691",
+        "to": "Bayshore Station",
+        "no": 9,
+        "stops": [
+          [
+            "15:05",
+            "Omer-Deslauriers"
+          ],
+          [
+            "15:19",
+            "ES Deslauriers"
+          ],
+          [
+            "15:24",
+            "Meadowlands/Merivale"
+          ],
+          [
+            "15:37",
+            "Greenbank / Baseline"
+          ],
+          [
+            "15:53",
+            "Bayshore Station B"
+          ]
+        ],
+        "notes": [
+          "This is a school trip"
+        ]
+      },
+      {
+        "k": "dir",
+        "t": "CONTINUE ROADWAY TO HOLLY ACRES, (L) HOLLY ACRES, (L) RICHMOND, FOLLOW RAMP TO QUEENSWAY EAST, EXIT PARKDALE SOUTH, (L) CARLING, (L) INGLEWOOD, (L) INGLEWOOD AGAIN TO STOP."
+      },
+      {
+        "k": "trip",
+        "route": "56",
+        "to": "Tunney's Station",
+        "no": 10,
+        "stops": [
+          [
+            "16:25",
+            "Inglewood at Hospital"
+          ],
+          [
+            "16:43",
+            "Tunney's Station E"
+          ]
+        ]
+      },
+      {
+        "k": "trip",
+        "route": "56",
+        "to": "Inglewood at Hospital",
+        "no": 11,
+        "stops": [
+          [
+            "16:55",
+            "Tunney's Station E"
+          ],
+          [
+            "17:16",
+            "Inglewood at Hospital"
+          ]
+        ]
+      },
+      {
+        "k": "trip",
+        "route": "56",
+        "to": "Tunney's Station",
+        "no": 12,
+        "stops": [
+          [
+            "17:22",
+            "Inglewood at Hospital"
+          ],
+          [
+            "17:40",
+            "Tunney's Station E"
+          ]
+        ]
+      },
+      {
+        "k": "trip",
+        "route": "56",
+        "to": "Inglewood at Hospital",
+        "no": 13,
+        "stops": [
+          [
+            "17:45",
+            "Tunney's Station E"
+          ],
+          [
+            "18:06",
+            "Inglewood at Hospital"
+          ]
+        ]
+      },
+      {
+        "k": "trip",
+        "route": "56",
+        "to": "Tunney's Station",
+        "no": 14,
+        "stops": [
+          [
+            "18:19",
+            "Inglewood at Hospital"
+          ],
+          [
+            "18:35",
+            "Tunney's Station E"
+          ]
+        ]
+      },
+      {
+        "k": "note",
+        "t": "Conduct Post Trip Checks at the End of Each Trip and at the End of the Line"
+      },
+      {
+        "k": "dir",
+        "t": "ROADWAY TO SCOTT, (L) SCOTT, (R) PARKDALE, (L) RAMP TO QUEENSWAY EAST, EXIT ST.LAURENT BLVD., (R) ST.LAURENT, (R) INDUSTRIAL TO DEPOT."
+      },
+      {
+        "k": "stop",
+        "time": "18:57",
+        "at": "Industrial Garage"
+      }
+    ],
+    "tg": "0",
+    "source": "JANPDA27 run guide (Weekday)"
+  }
+]

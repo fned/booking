@@ -295,6 +295,43 @@ def add_route_shapes(page):
     return page.replace('const SHAPES={};', 'const SHAPES=' + json.dumps(final, separators=(',', ':')) + ';', 1)
 
 
+def load_paddles():
+    pdir = P('data', 'paddles')
+    paddles = {}
+    if not os.path.isdir(pdir):
+        return paddles
+    for fn in sorted(os.listdir(pdir)):
+        if not fn.endswith('.json') or fn == 'index.json':
+            continue
+        key = fn[:-5]
+        paddles[key] = json.load(open(os.path.join(pdir, fn), encoding='utf8'))
+    return paddles
+
+
+def add_paddles(page, paddles):
+    if 'const PADDLE={};' not in page:
+        return page
+    return page.replace('const PADDLE={};', 'const PADDLE=' + json.dumps(paddles, ensure_ascii=False, separators=(',', ':')) + ';', 1)
+
+
+def publish_paddles(paddles):
+    if not paddles:
+        return
+    out = P('site', 'paddles')
+    os.makedirs(out, exist_ok=True)
+    index = {}
+    for key, runs in paddles.items():
+        fn = key + '.json'
+        json.dump(runs, open(os.path.join(out, fn), 'w', encoding='utf8'), ensure_ascii=False, separators=(',', ':'))
+        index[key] = {
+            'file': fn,
+            'runs': [{'id': r.get('id', ''), 'run': r.get('run', ''), 'day': r.get('day', ''), 'effective': r.get('effective', '')} for r in runs],
+        }
+    json.dump(index, open(os.path.join(out, 'index.json'), 'w', encoding='utf8'), ensure_ascii=False, separators=(',', ':'))
+    json.dump(paddles, open(os.path.join(out, 'all.json'), 'w', encoding='utf8'), ensure_ascii=False, separators=(',', ':'))
+    print('Published %d paddle files to site/paddles/' % len(paddles))
+
+
 def main():
     state = json.load(open(P('data', 'state.json'), encoding='utf8'))
     routes = json.load(open(P('data', 'routes.json'), encoding='utf8'))
@@ -371,9 +408,12 @@ def main():
     os.makedirs(P('site'), exist_ok=True)
     open(P('site', 'index.html'), 'w', encoding='utf8').write(head + body + '\n</body></html>\n')
     # Extra ready-made pages (e.g. My Work): build/my-work.html -> site/my-work.html
+    paddles = load_paddles()
+    publish_paddles(paddles)
     extra = P('build', 'my-work.html')
     if os.path.exists(extra):
         page = open(extra, encoding='utf8').read()
+        page = add_paddles(page, paddles)
         page = add_route_shapes(page)
         open(P('site', 'my-work.html'), 'w', encoding='utf8').write(page)
         print('Built site/my-work.html')

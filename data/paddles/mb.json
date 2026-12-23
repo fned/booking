@@ -1,0 +1,798 @@
+[
+  {
+    "id": "025009",
+    "run": "25-09",
+    "day": "Reduced Week",
+    "effective": "December 21, 2026",
+    "type": "",
+    "routes": [
+      "25",
+      "33",
+      "38",
+      "39",
+      "221"
+    ],
+    "items": [
+      {
+        "k": "note",
+        "t": "Conduct Post Trip Checks at the End of Each Trip and at the End of the Line"
+      },
+      {
+        "k": "stop",
+        "time": "05:57",
+        "at": "Industrial Garage",
+        "tag": "Sign-on"
+      },
+      {
+        "k": "stop",
+        "time": "06:07",
+        "at": "Industrial Garage"
+      },
+      {
+        "k": "dir",
+        "t": "(L) INDUSTRIAL, CONTINUE INNES, (L) BLAIR, (R) RAMP TO HWY 174 EAST, (R) TRIM ROAD (L) OLD MONTREAL ROAD, (L) CARDINAL CREEK TO ROUTE."
+      },
+      {
+        "k": "trip",
+        "route": "221",
+        "to": "Blair Station",
+        "no": 1,
+        "stops": [
+          [
+            "06:27",
+            "Cardinal Creek / Old Montreal"
+          ],
+          [
+            "06:34",
+            "Trim Park & Ride 2A"
+          ],
+          [
+            "06:41",
+            "Orleans Park & Ride F"
+          ],
+          [
+            "06:52",
+            "Blair Station C"
+          ]
+        ]
+      },
+      {
+        "k": "dir",
+        "t": "(R) ROADWAY TO BLAIR ROAD, (R) BLAIR, (L) RAMP TO HIGHWAY 174 EAST,, EXIT JEANNE DARC SOUTH, (L) INNES, (R) TENTH LINE, (L) BRIAN COBURN BLVD, (R) PORTOBELLO TO LOOP."
+      },
+      {
+        "k": "trip",
+        "route": "33",
+        "to": "Blair Station",
+        "no": 2,
+        "stops": [
+          [
+            "07:20",
+            "Portobello Loop"
+          ],
+          [
+            "07:25",
+            "Valin / Portobello"
+          ],
+          [
+            "07:30",
+            "Princess Louise/Montcrest"
+          ],
+          [
+            "07:34",
+            "Tenth Line/Charlemagne"
+          ],
+          [
+            "07:41",
+            "Place d'Orleans Station E"
+          ],
+          [
+            "07:43",
+            "Orleans Park & Ride F"
+          ],
+          [
+            "07:46",
+            "Jeanne D'Arc / Hwy 174 2A"
+          ],
+          [
+            "07:54",
+            "Blair Station C"
+          ]
+        ]
+      },
+      {
+        "k": "dir",
+        "t": "(R) ROADWAY TO BLAIR ROAD, (R) BLAIR, (L) RAMP TO HIGHWAY 174 EAST, (R) TRIM ROAD TO ROUNDABOUT AT TAYLOR CREEK, RETURN TO TRIM NORTH, (R) INTO PARK AND RIDE."
+      },
+      {
+        "k": "trip",
+        "route": "39",
+        "to": "Blair Station",
+        "no": 3,
+        "stops": [
+          [
+            "08:12",
+            "Trim Park and Ride 1A"
+          ],
+          [
+            "08:14",
+            "Taylor Creek/Lacolle"
+          ],
+          [
+            "08:17",
+            "Trim Park & Ride 2A"
+          ],
+          [
+            "08:24",
+            "Place d'Orleans Station E"
+          ],
+          [
+            "08:26",
+            "Orleans Park & Ride F"
+          ],
+          [
+            "08:40",
+            "Blair Station C"
+          ]
+        ]
+      },
+      {
+        "k": "trip",
+        "route": "38",
+        "to": "Trim Park & Ride",
+        "no": 4,
+        "stops": [
+          [
+            "08:45",
+            "Blair Station B"
+          ],
+          [
+            "08:56",
+            "Jeanne D'Arc / Hwy 174 1A"
+          ],
+          [
+            "09:06",
+            "Place d'Orleans Station B"
+          ],
+          [
+            "09:11",
+            "Jeanne D'Arc / Tenth Line"
+          ],
+          [
+            "09:19",
+            "Trim Park & Ride 1A"
+          ]
+        ]
+      },
+      {
+        "k": "dir",
+        "t": "(L) TRIM ROAD, (L) MILLENNIUM TO TIMEPOINT."
+      },
+      {
+        "k": "trip",
+        "route": "25",
+        "to": "Blair Station",
+        "no": 5,
+        "stops": [
+          [
+            "09:40",
+            "Millennium Prk B"
+          ],
+          [
+            "09:42",
+            "Innes / Trim"
+          ],
+          [
+            "09:52",
+            "Innes / Jeanne D'Arc"
+          ],
+          [
+            "10:00",
+            "Innes / Eastpark"
+          ],
+          [
+            "10:13",
+            "Blair Station A"
+          ]
+        ]
+      },
+      {
+        "k": "relief",
+        "time": "10:13",
+        "at": "Blair Station A"
+      },
+      {
+        "k": "trip",
+        "route": "25",
+        "to": "Millennium Prk",
+        "no": 6,
+        "stops": [
+          [
+            "10:52",
+            "Blair Station D"
+          ],
+          [
+            "11:03",
+            "Innes / Eastpark"
+          ],
+          [
+            "11:12",
+            "Innes / Jeanne D'Arc"
+          ],
+          [
+            "11:23",
+            "Innes / Trim"
+          ],
+          [
+            "11:30",
+            "Millennium Prk A"
+          ]
+        ]
+      },
+      {
+        "k": "trip",
+        "route": "25",
+        "to": "Blair Station",
+        "no": 7,
+        "stops": [
+          [
+            "11:40",
+            "Millennium Prk B"
+          ],
+          [
+            "11:42",
+            "Innes / Trim"
+          ],
+          [
+            "11:52",
+            "Innes / Jeanne D'Arc"
+          ],
+          [
+            "12:00",
+            "Innes / Eastpark"
+          ],
+          [
+            "12:13",
+            "Blair Station A"
+          ]
+        ]
+      },
+      {
+        "k": "trip",
+        "route": "25",
+        "to": "Millennium Prk",
+        "no": 8,
+        "stops": [
+          [
+            "12:52",
+            "Blair Station D"
+          ],
+          [
+            "13:05",
+            "Innes / Eastpark"
+          ],
+          [
+            "13:14",
+            "Innes / Jeanne D'Arc"
+          ],
+          [
+            "13:25",
+            "Innes / Trim"
+          ],
+          [
+            "13:33",
+            "Millennium Prk A"
+          ]
+        ]
+      },
+      {
+        "k": "trip",
+        "route": "25",
+        "to": "Blair Station",
+        "no": 9,
+        "stops": [
+          [
+            "13:40",
+            "Millennium Prk B"
+          ],
+          [
+            "13:42",
+            "Innes / Trim"
+          ],
+          [
+            "13:53",
+            "Innes / Jeanne D'Arc"
+          ],
+          [
+            "14:01",
+            "Innes / Eastpark"
+          ],
+          [
+            "14:14",
+            "Blair Station A"
+          ]
+        ]
+      },
+      {
+        "k": "relief",
+        "time": "14:14",
+        "at": "Blair Station A"
+      },
+      {
+        "k": "trip",
+        "route": "25",
+        "to": "Millennium Prk",
+        "no": 10,
+        "stops": [
+          [
+            "14:54",
+            "Blair Station D"
+          ],
+          [
+            "15:09",
+            "Innes / Eastpark"
+          ],
+          [
+            "15:19",
+            "Innes / Jeanne D'Arc"
+          ],
+          [
+            "15:31",
+            "Innes / Trim"
+          ],
+          [
+            "15:39",
+            "Millennium Prk A"
+          ]
+        ]
+      },
+      {
+        "k": "trip",
+        "route": "25",
+        "to": "Wanaki/Mikinak",
+        "no": 11,
+        "stops": [
+          [
+            "15:55",
+            "Millennium Prk B"
+          ],
+          [
+            "15:58",
+            "Innes / Trim"
+          ],
+          [
+            "16:10",
+            "Innes / Jeanne D'Arc"
+          ],
+          [
+            "16:18",
+            "Innes / Eastpark"
+          ],
+          [
+            "16:32",
+            "Blair Station A"
+          ],
+          [
+            "16:40",
+            "La Cité C."
+          ],
+          [
+            "16:55",
+            "Wanaki/Mikinak"
+          ]
+        ]
+      },
+      {
+        "k": "trip",
+        "route": "25",
+        "to": "Millennium Prk",
+        "no": 12,
+        "stops": [
+          [
+            "16:59",
+            "Wanaki/Mikinak"
+          ],
+          [
+            "17:04",
+            "La Cité C."
+          ],
+          [
+            "17:12",
+            "Blair Station D"
+          ]
+        ],
+        "notes": [
+          "NOTE: Lay-up before trip in the bay on Wanaki northbound, just south of Mikinak."
+        ]
+      },
+      {
+        "k": "relief",
+        "time": "17:12",
+        "at": "Blair Station D"
+      },
+      {
+        "k": "trip",
+        "route": "25",
+        "to": "Millennium Prk",
+        "no": 12,
+        "stops": [
+          [
+            "17:26",
+            "Innes / Eastpark"
+          ],
+          [
+            "17:37",
+            "Innes / Jeanne D'Arc"
+          ],
+          [
+            "17:48",
+            "Innes / Trim"
+          ],
+          [
+            "17:58",
+            "Millennium Prk A"
+          ]
+        ],
+        "cont": true
+      },
+      {
+        "k": "trip",
+        "route": "25",
+        "to": "Wanaki/Mikinak",
+        "no": 13,
+        "stops": [
+          [
+            "18:10",
+            "Millennium Prk B"
+          ],
+          [
+            "18:12",
+            "Innes / Trim"
+          ],
+          [
+            "18:22",
+            "Innes / Jeanne D'Arc"
+          ],
+          [
+            "18:30",
+            "Innes / Eastpark"
+          ],
+          [
+            "18:42",
+            "Blair Station A"
+          ],
+          [
+            "18:50",
+            "La Cité C."
+          ],
+          [
+            "19:05",
+            "Wanaki/Mikinak"
+          ]
+        ]
+      },
+      {
+        "k": "trip",
+        "route": "25",
+        "to": "Millennium Prk",
+        "no": 14,
+        "stops": [
+          [
+            "19:09",
+            "Wanaki/Mikinak"
+          ],
+          [
+            "19:14",
+            "La Cité C."
+          ],
+          [
+            "19:21",
+            "Blair Station D"
+          ],
+          [
+            "19:34",
+            "Innes / Eastpark"
+          ],
+          [
+            "19:44",
+            "Innes / Jeanne D'Arc"
+          ],
+          [
+            "19:53",
+            "Innes / Trim"
+          ],
+          [
+            "20:00",
+            "Millennium Prk A"
+          ]
+        ],
+        "notes": [
+          "NOTE: Lay-up before trip in the bay on Wanaki northbound, just south of Mikinak."
+        ]
+      },
+      {
+        "k": "trip",
+        "route": "39",
+        "to": "Blair Station",
+        "no": 15,
+        "stops": [
+          [
+            "20:10",
+            "Millennium Prk B"
+          ],
+          [
+            "20:16",
+            "Valin / Provence"
+          ],
+          [
+            "20:23",
+            "Taylor Creek/Lacolle"
+          ],
+          [
+            "20:26",
+            "Trim Park & Ride 2A"
+          ],
+          [
+            "20:33",
+            "Place d'Orleans Station E"
+          ],
+          [
+            "20:35",
+            "Orleans Park & Ride F"
+          ],
+          [
+            "20:46",
+            "Blair Station C"
+          ]
+        ]
+      },
+      {
+        "k": "note",
+        "t": "Conduct Post Trip Checks at the End of Each Trip and at the End of the Line"
+      },
+      {
+        "k": "dir",
+        "t": "(R) ROADWAY TO BLAIR, (R) BLAIR, (R) INNES, INDUSTRIAL, (R) INTO INDUSTRIAL DEPOT."
+      },
+      {
+        "k": "stop",
+        "time": "21:01",
+        "at": "Industrial Garage"
+      }
+    ],
+    "tg": "0",
+    "source": "JANPRW27 reduced week run guide"
+  },
+  {
+    "id": "057007",
+    "run": "57-07",
+    "day": "Reduced Week",
+    "effective": "December 21, 2026",
+    "type": "",
+    "routes": [
+      "40",
+      "57",
+      "74"
+    ],
+    "items": [
+      {
+        "k": "note",
+        "t": "Conduct Post Trip Checks at the End of Each Trip and at the End of the Line"
+      },
+      {
+        "k": "stop",
+        "time": "13:49",
+        "at": "Industrial Garage",
+        "tag": "Sign-on"
+      },
+      {
+        "k": "stop",
+        "time": "13:59",
+        "at": "Industrial Garage"
+      },
+      {
+        "k": "dir",
+        "t": "(L) INDUSTRIAL, (R) ST.LAURENT, (R) INTO ELMVALE TERMINAL."
+      },
+      {
+        "k": "trip",
+        "route": "40",
+        "to": "St Laurent Station",
+        "no": 1,
+        "stops": [
+          [
+            "14:07",
+            "Elmvale B"
+          ],
+          [
+            "14:13",
+            "St.Laurent/Belfast"
+          ],
+          [
+            "14:21",
+            "St Laurent Station B"
+          ]
+        ]
+      },
+      {
+        "k": "dir",
+        "t": "CONTINUE ROADWAY TO LOWER LEVEL, (L) RAMP TO ST LAURENT, (L) ST LAURENT, (R) TREMBLAY, (R) VANIER PKWY, (R) RAMP TO QUEENSWAY WEST, EXIT PARKDALE, (R) PARKDALE, (L) SCOTT, (R) TUNNEYS STATION."
+      },
+      {
+        "k": "trip",
+        "route": "57",
+        "to": "Murmansk Run",
+        "no": 2,
+        "stops": [
+          [
+            "14:48",
+            "Tunney's Station B"
+          ],
+          [
+            "15:00",
+            "Lincoln Fields Station 4A"
+          ],
+          [
+            "15:16",
+            "Bayshore Station C"
+          ],
+          [
+            "15:30",
+            "Robertson/Richmond"
+          ],
+          [
+            "15:42",
+            "Fitzgerald / Moodie"
+          ],
+          [
+            "15:55",
+            "Murmansk Run"
+          ]
+        ]
+      },
+      {
+        "k": "trip",
+        "route": "57",
+        "to": "Tunney's Station",
+        "no": 3,
+        "stops": [
+          [
+            "15:59",
+            "Murmansk Run"
+          ],
+          [
+            "16:16",
+            "Robertson/Richmond"
+          ],
+          [
+            "16:28",
+            "Bayshore Station A"
+          ],
+          [
+            "16:43",
+            "Lincoln Fields Station 3A"
+          ],
+          [
+            "16:44",
+            "Lincoln Fields Station 2A"
+          ],
+          [
+            "17:02",
+            "Tunney's Station C"
+          ]
+        ]
+      },
+      {
+        "k": "relief",
+        "time": "17:02",
+        "at": "Tunney's Station C"
+      },
+      {
+        "k": "trip",
+        "route": "74",
+        "to": "Limebank Station",
+        "no": 4,
+        "stops": [
+          [
+            "17:06",
+            "Tunney's Station F"
+          ],
+          [
+            "17:12",
+            "Westboro A"
+          ],
+          [
+            "17:20",
+            "Lincoln Fields Station 1B"
+          ],
+          [
+            "17:22",
+            "Queensway Station 1A"
+          ],
+          [
+            "17:30",
+            "Baseline Station 1D"
+          ],
+          [
+            "17:42",
+            "Fallowfield Station A"
+          ],
+          [
+            "17:53",
+            "Nepean Woods A"
+          ],
+          [
+            "17:58",
+            "Riverview Park & Ride A"
+          ],
+          [
+            "18:15",
+            "Limebank Station C"
+          ]
+        ]
+      },
+      {
+        "k": "trip",
+        "route": "74",
+        "to": "Tunney's Station",
+        "no": 5,
+        "stops": [
+          [
+            "18:20",
+            "Limebank Station H"
+          ],
+          [
+            "18:27",
+            "Riverview Park & Ride B"
+          ],
+          [
+            "18:34",
+            "Nepean Woods B"
+          ],
+          [
+            "18:43",
+            "Fallowfield Station B"
+          ],
+          [
+            "18:55",
+            "Baseline Station 2B"
+          ],
+          [
+            "19:02",
+            "Queensway Station 2A"
+          ],
+          [
+            "19:04",
+            "Lincoln Fields Station 2A"
+          ],
+          [
+            "19:11",
+            "Westboro B"
+          ],
+          [
+            "19:20",
+            "Tunney's Station C"
+          ]
+        ],
+        "notes": [
+          "Note:At Limebak Station, layup at assigned pick-up stop."
+        ]
+      },
+      {
+        "k": "note",
+        "t": "Conduct Post Trip Checks at the End of Each Trip and at the End of the Line"
+      },
+      {
+        "k": "dir",
+        "t": "ROADWAY TO SCOTT, (L) SCOTT, (R) PARKDALE, (L) RAMP TO QUEENSWAY EAST, EXIT ST.LAURENT BLVD., (R) ST.LAURENT, (R) INDUSTRIAL TO DEPOT."
+      },
+      {
+        "k": "stop",
+        "time": "19:42",
+        "at": "Industrial Garage"
+      }
+    ],
+    "tg": "0",
+    "source": "JANPRW27 reduced week run guide"
+  }
+]

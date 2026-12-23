@@ -1,0 +1,600 @@
+[
+  {
+    "id": "005003",
+    "run": "5-03",
+    "day": "Saturday",
+    "effective": "December 26, 2026",
+    "type": "60",
+    "routes": [
+      "5",
+      "61",
+      "62",
+      "63",
+      "70",
+      "173"
+    ],
+    "items": [
+      {
+        "k": "note",
+        "t": "Conduct Post Trip Checks at the End of Each Trip and at the End of the Line"
+      },
+      {
+        "k": "stop",
+        "time": "07:13",
+        "at": "Industrial Garage",
+        "tag": "Sign-on"
+      },
+      {
+        "k": "stop",
+        "time": "07:23",
+        "at": "Industrial Garage"
+      },
+      {
+        "k": "dir",
+        "t": "(R) ROADWAY TO BELFAST, (L) BELFAST, (L) TRAINYARDS, (R) TERMINAL, (R) BUSES ONLY ROADWAY TO TRANSITWAY, (L) TRANSITWAY, (L) TRANSITWAY SOUTH, FOLLOW RAMP TO HUNT CLUB WEST, (L) WOODROFFE, (R) BUSES ONLY ROADWAY TO TRANSITWAY TO FALLOWFIELD STATION."
+      },
+      {
+        "k": "trip",
+        "route": "173",
+        "to": "Citigate / Crosskeys",
+        "no": 1,
+        "stops": [
+          [
+            "07:56",
+            "Fallowfield Station A"
+          ],
+          [
+            "08:01",
+            "Greenbank / Malvern"
+          ],
+          [
+            "08:07",
+            "Kennevale"
+          ],
+          [
+            "08:12",
+            "Citigate / Crosskeys"
+          ]
+        ]
+      },
+      {
+        "k": "dir",
+        "t": "CITIGATE NB, (R)CROSSKEYS, (L)STRANDHERD, (L) CITIGATE TO SCHEDULE."
+      },
+      {
+        "k": "trip",
+        "route": "173",
+        "to": "Fallowfield Station",
+        "no": 2,
+        "stops": [
+          [
+            "08:14",
+            "Citigate / Crosskeys"
+          ],
+          [
+            "08:18",
+            "Kennevale"
+          ],
+          [
+            "08:24",
+            "Greenbank / Malvern"
+          ],
+          [
+            "08:29",
+            "Fallowfield Station B"
+          ]
+        ]
+      },
+      {
+        "k": "trip",
+        "route": "70",
+        "to": "Limebank Station",
+        "no": 3,
+        "stops": [
+          [
+            "08:35",
+            "Fallowfield Station A"
+          ],
+          [
+            "08:48",
+            "CITIGATE CROSSKEYS"
+          ],
+          [
+            "08:57",
+            "Tartan / Jockvale"
+          ],
+          [
+            "09:03",
+            "Barrhaven Ctr B"
+          ],
+          [
+            "09:05",
+            "Market Place B"
+          ],
+          [
+            "09:07",
+            "Strandherd P&R B"
+          ],
+          [
+            "09:15",
+            "Stoneway"
+          ],
+          [
+            "09:18",
+            "Nepean Woods A"
+          ],
+          [
+            "09:23",
+            "Riverview Park & Ride A"
+          ],
+          [
+            "09:28",
+            "Limebank Station C"
+          ]
+        ]
+      },
+      {
+        "k": "trip",
+        "route": "70",
+        "to": "Fallowfield Station",
+        "no": 4,
+        "stops": [
+          [
+            "09:37",
+            "Limebank Station I"
+          ],
+          [
+            "09:42",
+            "Riverview Park & Ride B"
+          ],
+          [
+            "09:47",
+            "Stoneway"
+          ],
+          [
+            "09:57",
+            "Strandherd P&R A"
+          ],
+          [
+            "09:59",
+            "Market Place A"
+          ],
+          [
+            "10:01",
+            "Barrhaven Ctr A"
+          ],
+          [
+            "10:06",
+            "Tartan / Jockvale"
+          ],
+          [
+            "10:15",
+            "CITIGATE CROSSKEYS"
+          ],
+          [
+            "10:30",
+            "Fallowfield Station B"
+          ]
+        ]
+      },
+      {
+        "k": "relief",
+        "time": "10:30",
+        "at": "Fallowfield Station B"
+      },
+      {
+        "k": "dir",
+        "t": "CONTINUE ROADWAY TO FALLOWFIELD (R) FALLOWFIELD, (R) AGAIN ON FALLOWFIELD, (R) SHEA TO TIMEPOINT."
+      },
+      {
+        "k": "trip",
+        "route": "61",
+        "to": "Tunney's Station",
+        "no": 5,
+        "stops": [
+          [
+            "11:31",
+            "CARDELREC - Goulbourn"
+          ],
+          [
+            "11:57",
+            "Terry Fox Station 4A"
+          ],
+          [
+            "12:01",
+            "Kanata TC"
+          ],
+          [
+            "12:13",
+            "Bayshore Station A"
+          ],
+          [
+            "12:20",
+            "Pinecrest B"
+          ],
+          [
+            "12:29",
+            "Lincoln Fields Station 3B"
+          ],
+          [
+            "12:38",
+            "Richmond/Golden"
+          ],
+          [
+            "12:44",
+            "Tunney's Station C"
+          ]
+        ]
+      },
+      {
+        "k": "trip",
+        "route": "63",
+        "to": "Innovation P&R",
+        "no": 6,
+        "stops": [
+          [
+            "13:00",
+            "Tunney's Station B"
+          ],
+          [
+            "13:08",
+            "Richmond/Golden"
+          ],
+          [
+            "13:18",
+            "Lincoln Fields Station 3B"
+          ],
+          [
+            "13:27",
+            "Bayshore Station B"
+          ],
+          [
+            "13:35",
+            "Teron Station A"
+          ],
+          [
+            "13:44",
+            "Legget/Terry Fox"
+          ],
+          [
+            "13:50",
+            "Innovation P&R A"
+          ],
+          [
+            "13:58",
+            "Maxwell Bridge/ March Road"
+          ],
+          [
+            "14:08",
+            "Innovation P&R B"
+          ]
+        ]
+      },
+      {
+        "k": "trip",
+        "route": "63",
+        "to": "Tunney's Station",
+        "no": 7,
+        "stops": [
+          [
+            "14:17",
+            "Innovation P&R A"
+          ],
+          [
+            "14:25",
+            "Maxwell Bridge/ March Road"
+          ],
+          [
+            "14:34",
+            "Innovation P&R B"
+          ],
+          [
+            "14:46",
+            "Eagleson Park & Ride A"
+          ],
+          [
+            "15:03",
+            "Lincoln Fields Station 3B"
+          ],
+          [
+            "15:12",
+            "Richmond/Golden"
+          ],
+          [
+            "15:21",
+            "Tunney's Station C"
+          ]
+        ]
+      },
+      {
+        "k": "relief",
+        "time": "15:21",
+        "at": "Tunney's Station C"
+      },
+      {
+        "k": "trip",
+        "route": "62",
+        "to": "CARDELREC - Goulbourn",
+        "no": 8,
+        "stops": [
+          [
+            "15:32",
+            "Tunney's Station B"
+          ],
+          [
+            "15:40",
+            "Richmond/Golden"
+          ],
+          [
+            "15:50",
+            "Lincoln Fields Station 3B"
+          ],
+          [
+            "15:55",
+            "Pinecrest A"
+          ],
+          [
+            "16:00",
+            "Bayshore Station B"
+          ],
+          [
+            "16:08",
+            "Teron Station A"
+          ],
+          [
+            "16:16",
+            "Terry Fox Station 3C"
+          ],
+          [
+            "16:24",
+            "Tanger Outlet Mall"
+          ],
+          [
+            "16:37",
+            "Granite Ridge"
+          ],
+          [
+            "16:45",
+            "CARDELREC - Goulbourn"
+          ]
+        ]
+      },
+      {
+        "k": "dir",
+        "t": "CONTINUE SHEA S/B,TO TRAFFIC CIRCLE AT FERNBANK, LOOP AROUND AND TAKE SHEA N/B BACK TO LAYUP AT CARDEL REC."
+      },
+      {
+        "k": "trip",
+        "route": "62",
+        "to": "Tunney's Station",
+        "no": 9,
+        "stops": [
+          [
+            "17:16",
+            "CARDELREC - Goulbourn"
+          ],
+          [
+            "17:22",
+            "Granite Ridge"
+          ],
+          [
+            "17:34",
+            "Tanger Outlet Mall"
+          ],
+          [
+            "17:42",
+            "Terry Fox Station 4A"
+          ],
+          [
+            "17:49",
+            "Teron Station B"
+          ],
+          [
+            "17:59",
+            "Bayshore Station A"
+          ],
+          [
+            "18:04",
+            "Pinecrest B"
+          ],
+          [
+            "18:14",
+            "Lincoln Fields Station 3B"
+          ],
+          [
+            "18:22",
+            "Richmond/Golden"
+          ],
+          [
+            "18:31",
+            "Tunney's Station C"
+          ]
+        ]
+      },
+      {
+        "k": "trip",
+        "route": "61",
+        "to": "Terry Fox Station",
+        "no": 10,
+        "stops": [
+          [
+            "18:47",
+            "Tunney's Station B"
+          ],
+          [
+            "18:55",
+            "Richmond/Golden"
+          ],
+          [
+            "19:05",
+            "Lincoln Fields Station 3B"
+          ],
+          [
+            "19:10",
+            "Pinecrest A"
+          ],
+          [
+            "19:15",
+            "Bayshore Station B"
+          ],
+          [
+            "19:32",
+            "Terry Fox Station 3C"
+          ]
+        ]
+      },
+      {
+        "k": "relief",
+        "time": "19:32",
+        "at": "Terry Fox Station 3C"
+      },
+      {
+        "k": "dir",
+        "t": "LORD BYNG, (R) KANATA, CASTLEFRANK, (L) RAMP TO QUEENSWAY EAST, EXIT ST.LAURENT SOUTH, (R) ROADWAY TO ELMVALE ACRES, (L) BUSES ONLY ROADWAY TO ELMVALE STATION."
+      },
+      {
+        "k": "trip",
+        "route": "5",
+        "to": "Laurier Station",
+        "no": 11,
+        "stops": [
+          [
+            "20:56",
+            "Elmvale A"
+          ],
+          [
+            "21:03",
+            "Hospital main stop"
+          ],
+          [
+            "21:10",
+            "St.Paul University"
+          ],
+          [
+            "21:17",
+            "Elgin / Gladstone"
+          ],
+          [
+            "21:22",
+            "Rideau C. E B"
+          ],
+          [
+            "21:28",
+            "Laurier Station"
+          ]
+        ]
+      },
+      {
+        "k": "trip",
+        "route": "5",
+        "to": "Elmvale",
+        "no": 12,
+        "stops": [
+          [
+            "21:36",
+            "Laurier Station"
+          ],
+          [
+            "21:40",
+            "Rideau C. W A"
+          ],
+          [
+            "21:48",
+            "Elgin / Gladstone"
+          ],
+          [
+            "21:54",
+            "St.Paul University"
+          ],
+          [
+            "22:01",
+            "Hospital main stop"
+          ],
+          [
+            "22:08",
+            "Elmvale A"
+          ]
+        ]
+      },
+      {
+        "k": "trip",
+        "route": "5",
+        "to": "Laurier Station",
+        "no": 13,
+        "stops": [
+          [
+            "22:26",
+            "Elmvale A"
+          ],
+          [
+            "22:32",
+            "Hospital main stop"
+          ],
+          [
+            "22:39",
+            "St.Paul University"
+          ],
+          [
+            "22:45",
+            "Elgin / Gladstone"
+          ],
+          [
+            "22:50",
+            "Rideau C. E B"
+          ],
+          [
+            "22:56",
+            "Laurier Station"
+          ]
+        ]
+      },
+      {
+        "k": "trip",
+        "route": "5",
+        "to": "Elmvale",
+        "no": 14,
+        "stops": [
+          [
+            "23:06",
+            "Laurier Station"
+          ],
+          [
+            "23:10",
+            "Rideau C. W A"
+          ],
+          [
+            "23:18",
+            "Elgin / Gladstone"
+          ],
+          [
+            "23:24",
+            "St.Paul University"
+          ],
+          [
+            "23:30",
+            "Hospital main stop"
+          ],
+          [
+            "23:37",
+            "Elmvale A"
+          ]
+        ]
+      },
+      {
+        "k": "note",
+        "t": "Conduct Post Trip Checks at the End of Each Trip and at the End of the Line"
+      },
+      {
+        "k": "dir",
+        "t": "(L) ST.LAURENT, (L) INDUSTRIAL, (R) INTO INDUSTRIAL DEPOT."
+      },
+      {
+        "k": "stop",
+        "time": "23:49",
+        "at": "Industrial Garage"
+      }
+    ],
+    "tg": "4",
+    "source": "JANPSA27 Saturday run guide"
+  }
+]

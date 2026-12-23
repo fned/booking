@@ -1,0 +1,126 @@
+{
+  "sat": {
+    "file": "sat.json",
+    "runs": [
+      {
+        "id": "105002",
+        "run": "105-02",
+        "day": "Saturday",
+        "effective": "December 26, 2026"
+      },
+      {
+        "id": "007003",
+        "run": "7-03",
+        "day": "Saturday",
+        "effective": "December 26, 2026"
+      }
+    ]
+  },
+  "sun": {
+    "file": "sun.json",
+    "runs": [
+      {
+        "id": "019004",
+        "run": "19-04",
+        "day": "Sunday",
+        "effective": "December 20, 2026"
+      }
+    ]
+  },
+  "daily": {
+    "file": "daily.json",
+    "runs": [
+      {
+        "id": "025004",
+        "run": "25-04",
+        "day": "Weekday",
+        "effective": "January 04, 2027"
+      },
+      {
+        "id": "010005",
+        "run": "10-05",
+        "day": "Weekday",
+        "effective": "January 04, 2027"
+      }
+    ]
+  },
+  "xmas": {
+    "file": "xmas.json",
+    "runs": [
+      {
+        "id": "024004",
+        "run": "24-04",
+        "day": "Reduced Week",
+        "effective": "December 21, 2026"
+      },
+      {
+        "id": "074002",
+        "run": "74-02",
+        "day": "Reduced Week",
+        "effective": "December 21, 2026"
+      }
+    ]
+  },
+  "ny": {
+    "file": "ny.json",
+    "runs": [
+      {
+        "id": "024004",
+        "run": "24-04",
+        "day": "Reduced Week",
+        "effective": "December 21, 2026"
+      },
+      {
+        "id": "074002",
+        "run": "74-02",
+        "day": "Reduced Week",
+        "effective": "December 21, 2026"
+      }
+    ]
+  },
+  "mb": {
+    "file": "mb.json",
+    "runs": [
+      {
+        "id": "025009",
+        "run": "25-09",
+        "day": "Reduced Week",
+        "effective": "December 21, 2026"
+      },
+      {
+        "id": "057007",
+        "run": "57-07",
+        "day": "Reduced Week",
+        "effective": "December 21, 2026"
+      }
+    ]
+  },
+  "easter": {
+    "file": "easter.json",
+    "runs": [
+      {
+        "id": "039006",
+        "run": "39-06",
+        "day": "Reduced Week",
+        "effective": "December 21, 2026"
+      },
+      {
+        "id": "724010",
+        "run": "724-10",
+        "day": "Reduced Week",
+        "effective": "December 21, 2026"
+      }
+    ]
+  },
+  "dec28": {
+    "file": "dec28.json",
+    "runs": [
+      {
+        "id": "005003",
+        "run": "5-03",
+        "day": "Saturday",
+        "effective": "December 26, 2026"
+      }
+    ]
+  }
+}
