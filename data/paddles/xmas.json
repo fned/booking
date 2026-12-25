@@ -1006,6 +1006,10 @@
         ]
       },
       {
+        "k": "dir",
+        "t": "HEAD EAST ON FLEWELLYN, (L) EAGLESON, (L) TERRY FOX, (L) INNOVATION TO PARK AND RIDE"
+      },
+      {
         "k": "trip",
         "route": "63",
         "to": "Tunney's Station",
